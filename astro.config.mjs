@@ -44,6 +44,11 @@ export default defineConfig({
 							collapsed: true,
 							items: [{ autogenerate: { directory: 'projects/white-album-2' } }],
 						},
+						{
+							label: 'Dohna Dohna',
+							collapsed: true,
+							items: [{ autogenerate: { directory: 'projects/dohna-dohna' } }],
+						},
 					],
 				},
 				{ label: 'About', slug: 'about' },
