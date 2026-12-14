@@ -11,7 +11,7 @@ the project adds.
 
 ## Five changes
 
-Each one has a chapter in the repository's
+They are described in the repository's
 [changes](https://github.com/voyevoda-atelier/white-album-2/blob/main/docs/port/changes.md).
 
 | Area | What changed |
@@ -35,7 +35,8 @@ changes nothing in the game folder.
 Two test files added to wa2port's own: one for the English patch (the
 archive, the pairing of programs and texts, the opening scenes run in
 English), one for the subtitle format and its triggers. Both pass over the
-real files when a patched game folder is given, and are skipped otherwise.
+real files when a patched game folder is given; without one, the first is
+skipped and the second runs on a made-up sample.
 
 Six of wa2port's tests read the Chinese translation's files and fail
 without them. The port does not need those files.

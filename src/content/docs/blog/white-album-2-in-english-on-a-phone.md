@@ -16,9 +16,9 @@ out. The full record is in the repository.
 
 ## Why a fork
 
-WHITE ALBUM 2 has no official English release. English readers play the
-Windows edition with a fan patch, which leaves a very long, text-heavy game
-readable in English only on a Windows PC.
+WHITE ALBUM 2 has no official English release. Its complete fan
+translation, by Todokanai TL, patches the Windows edition: a very long,
+text-heavy game, read in English at a desk.
 
 Someone had already done the hard part.
 [wa2port](https://github.com/codescv/wa2port), by Chi Zhang, is a
@@ -67,14 +67,14 @@ phone.
 It is also much less tested than the Fate port, and the documentation says
 so. On my phone, the title screen, the opening movie and the first scene
 were checked in English. A subtitled video, the subtitles on screen, the
-galleries and a reading to the end were not. The tests that run on a
+galleries and a reading to the end are not recorded as checked. The tests that run on a
 computer go further, through the opening scenes, but a test does not look
 at a screen. If you try it, tell me what happens.
 
 ## How it was done
 
 As before: I chose what to port, provided the game and made the decisions,
-and the checks were made on my phone; an AI assistant did much of the
+and the checks on a device were made on my phone; an AI assistant did much of the
 investigation and wrote most of the changes, the tool and the
 documentation, under my direction.
 

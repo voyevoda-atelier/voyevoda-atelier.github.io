@@ -7,9 +7,10 @@ sidebar:
 
 ## The starting point
 
-The aim was to read WHITE ALBUM 2 in English on my phone. The game exists
-in English only as a fan patch for the Windows edition, so the question was
-what could run those patched files on Android.
+The aim was to read WHITE ALBUM 2 in English on my phone. The game has no
+official English release. Its complete fan translation, by Todokanai TL,
+patches the Windows edition, so the question was what could run those
+patched files on Android.
 
 Three bases were on the table: wa2port, which is open source and already
 ran the Japanese PC files on Android; a ready-made APK of another Android
@@ -37,10 +38,13 @@ As in the other project, each change is one commit and one chapter of
 documentation: the symptom, the cause, the fix, the files, and a
 **Checked** line that says where it was verified, or that it was not.
 
-## The order of the work
+## The work, change by change
 
 The changes were made on 12 and 13 November 2026. The first build was tried
-on an emulator, then installed on the phone on 12 November.
+on an emulator, then installed on the phone on 12 November. The list below
+follows the commits, which were split by theme afterwards; my notes date
+the English interface and the first English scene to 12 November and the
+subtitles to 13 November.
 
 1. **Video.** The patch's subtitled videos use an audio codec that
    wa2port's minimal FFmpeg build did not include. The decoder was added,
@@ -58,11 +62,12 @@ on an emulator, then installed on the phone on 12 November.
 On the phone, the title screen, the opening movie and the first scene were
 checked in English on 12 November.
 
-The repository was prepared for publication on 14 December 2026: the video
-libraries were rebuilt in a neutral folder and compared with the ones that
-had run on the phone, the install script was rewritten to take the game
-folder as an argument, and the tests were run again with the patched game
-files.
+When the changes were committed, on 29 November, the video libraries were
+rebuilt in a neutral folder and compared with the ones that had run on the
+phone, and the install script was rewritten to take the game folder as an
+argument. On 14 December the repository was prepared for publication:
+documentation in English, a neutral text preview, and the tests run again
+with the patched game files.
 
 ## Decisions worth knowing
 
@@ -92,9 +97,9 @@ Each has an entry in the repository's
   and the README says so.
 - **No APK.** Source only, as for every project here.
 
-## How the work was shared
+## Who did what
 
 I chose what to port, provided the game and made these decisions; the
-checks were made on my phone. An AI assistant did much of the investigation and wrote
+checks on a device were made on my phone. An AI assistant did much of the investigation and wrote
 most of the changes, the tool and the documentation, under my direction.
 More on the [About](/about/) page.

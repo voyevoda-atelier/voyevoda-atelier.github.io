@@ -52,7 +52,7 @@ files to the phone.
 
 ## Known limitations
 
-- Not checked on a device: a subtitled video of the patch, the patch's
+- Not recorded as checked on a device: a subtitled video of the patch, the patch's
   subtitles drawn on screen, the galleries and scene replay, and reading the
   game to the end.
 - The video libraries in the repository were rebuilt for publication and
@@ -78,7 +78,7 @@ The full list is in the [README](https://github.com/voyevoda-atelier/white-album
 ## How it was done
 
 A personal hobby project: I chose what to port, provided the game and made
-the decisions; the checks listed here were made on my phone. An AI
+the decisions; the checks on a device were made on my phone. An AI
 assistant did much of the investigation and wrote most of the changes, the
 tool and the documentation, under my direction.
 

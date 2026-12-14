@@ -6,8 +6,7 @@ sidebar:
 ---
 
 The Fate port repaired an existing general-purpose engine. This one starts
-from something rarer: an engine written again from nothing for a single
-game.
+from something rarer: an engine rewritten from scratch for a single game.
 
 ## Leaf's engine
 

@@ -8,11 +8,11 @@ sidebar:
 ## What it is
 
 WHITE ALBUM 2 ([VNDB](https://vndb.org/v7771)) is a visual novel by Leaf,
-the visual novel brand of AQUAPLUS. It follows Leaf's WHITE ALBUM of 1998 in
-name and in theme, with a new story and a new cast.
+the visual novel brand of AQUAPLUS. It is set about ten years after Leaf's
+WHITE ALBUM (1998), in the same world, with a new story and a new cast.
 
-Kitahara Haruki, in his last year of high school, is the last member of a
-light music club that fell apart shortly before the school festival. He
+Kitahara Haruki, in his last year of high school, plays guitar in a light
+music club whose band falls apart shortly before the school festival. He
 rebuilds it with two schoolmates: Ogiso Setsuna, who sings, and Touma
 Kazusa, who plays the piano. What starts as a story about putting a band
 together becomes a story about three people who cannot all get what they
