@@ -39,6 +39,11 @@ export default defineConfig({
 							collapsed: false,
 							items: [{ autogenerate: { directory: 'projects/fate-stay-night-hollow-ataraxia' } }],
 						},
+						{
+							label: 'WHITE ALBUM 2',
+							collapsed: true,
+							items: [{ autogenerate: { directory: 'projects/white-album-2' } }],
+						},
 					],
 				},
 				{ label: 'About', slug: 'about' },
