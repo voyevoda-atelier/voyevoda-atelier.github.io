@@ -1,0 +1,48 @@
+---
+title: Visual novels on a phone
+description: Hobby ports of visual novels to phones, with the documentation of how each one was done.
+template: splash
+hero:
+  title: Atelier Voyevoda
+  tagline: Visual novels I own, made playable on a phone. Each project is published with the record of what was done and why.
+  actions:
+    - text: Projects
+      link: /projects/
+      icon: right-arrow
+    - text: Blog
+      link: /blog/
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<CardGrid>
+	<Card title="What this is" icon="open-book">
+		A hobby. Many visual novels only run on Windows, some only on old Windows.
+		They are long, almost all reading, and a phone suits them well. Each
+		project here makes one of them run on a phone from the files of a copy
+		you own.
+	</Card>
+	<Card title="What you will find" icon="document">
+		Source code, tools, a guide to get the game running, and the record of
+		the work: what was changed, the choices made, what was checked and what
+		was not.
+	</Card>
+	<Card title="What you will not find" icon="warning">
+		Game files, download links, keys or ready-made APKs. You bring your own
+		copy of the game.
+	</Card>
+	<Card title="Requests" icon="comment">
+		Something broken, another platform, another game you would like on a
+		phone: open an issue on the project's repository. No promise, but
+		requests are read.
+	</Card>
+</CardGrid>
+
+## Latest project
+
+<LinkCard
+	title="Fate/stay night & Fate/hollow ataraxia"
+	description="Both PC visual novels on Android, each as its own app, on a fork of the krkr2 (Kirikiri) engine."
+	href="/projects/fate-stay-night-hollow-ataraxia/"
+/>

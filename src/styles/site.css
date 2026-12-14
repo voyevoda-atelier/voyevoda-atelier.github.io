@@ -1,0 +1,11 @@
+/* Accent colour of the site; everything else is Starlight's default. */
+:root {
+	--sl-color-accent-low: #2b1a1f;
+	--sl-color-accent: #b3384e;
+	--sl-color-accent-high: #f2c4cc;
+}
+:root[data-theme='light'] {
+	--sl-color-accent-low: #f6d9de;
+	--sl-color-accent: #a32d43;
+	--sl-color-accent-high: #4d1420;
+}
