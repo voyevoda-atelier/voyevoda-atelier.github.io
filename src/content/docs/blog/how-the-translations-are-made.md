@@ -41,20 +41,24 @@ to guess what it was.
    byte.
 2. **Style sheet and glossary, before the first line.** The style sheet
    fixes the register, honorifics, name order, and the voice of each main
-   character: level of language, verbal tics, how they refer to themselves.
-   The glossary fixes names and recurring terms. Both are decided by me, and
+   character: how formal they are, verbal tics, how they refer to themselves.
+   The glossary fixes names and recurring terms. The decisions in both are mine, and
    both grow as the work goes on.
 3. **Translation in batches.** An AI assistant translates scene by scene,
-   with the style sheet, the glossary and the scenes around it. When the
+   with the style sheet, the glossary and the translation of the scenes
+   before it. When the
    order of the file is not the order on screen (choices, branches, text
    shared by several routes), the translator also gets the flow of the
    scene. A pilot batch showed why: without it, the reply that follows a
    choice gets attached to the wrong question.
 4. **Independent review against the Japanese.** A second AI pass, which has
-   not seen the reasoning of the first, compares each batch with the
-   original and reports what it can verify: mistranslations, a character out
-   of voice, a term that departs from the glossary. It does not correct
-   anything itself; the corrections are a separate step, so that every
+   not seen the reasoning of the first, reviews each batch against the
+   original (in full for the first batches, then by samples: all menus and
+   choices, every line the translator flagged, a share of the rest) and
+   reports what it can verify: mistranslations, a character out
+   of voice, a term that departs from the glossary. The whole text is
+   reviewed once more before a translation is published. The reviewer does
+   not correct anything itself; the corrections are a separate step, so that every
    change can be traced to a reported problem.
 5. **Automatic checks.** A checker verifies what a machine can verify
    exactly: no line left untranslated, identifiers unchanged, control codes
@@ -65,19 +69,21 @@ to guess what it was.
    game aligns names, tics and recurring terms that drifted from one batch
    to the next.
 7. **Back into the game.** The translation is put back with the same tool
-   and read on screen. I review by samples and in play. A line that is
+   and read on screen. I review samples and read the result in play. A line that is
    correct in a file can still be wrong in its scene.
 
 ## The limits
 
-This is an amateur translation assisted by AI, not a professional
-localisation. The review reduces errors; it does not remove them all, and I
-do not claim to have read every line against the original. Each project
-says how much of it was reviewed, and how. Doubts raised during the work are
-kept as notes on the lines concerned, not erased.
+This is an amateur translation, not a professional localisation. The text
+is translated by an AI assistant and checked against the Japanese by a
+second AI pass. My own review is of the English, by samples and in play; I
+do not read Japanese, so I do not check lines against the original myself.
+The review reduces errors; it does not remove them all. Each project says
+how much of it was reviewed, and how.
 
 No translation is published for a work that has an official English
-edition, or an announced one.
+edition, or an announced one, and a patch is withdrawn if one is released or
+if the publisher asks.
 
 ## What is published, and how to do it your own way
 
@@ -87,8 +93,8 @@ For each translated work:
   own copy of the game;
 - **the translation itself**, line by line with its identifiers, so that a
   correction is a one-line change anyone can propose;
-- **the style sheet and the list of choices**. Where a choice is hard to
-  judge without the original, the page quotes the short Japanese passage
+- **the translation choices**. Where a choice is hard to judge without the
+  original, the page quotes a short Japanese passage
   next to its translation and explains the decision;
 - **a bilingual glossary**: each name and recurring term in Japanese, its
   translation, and a remark when the choice needs one;

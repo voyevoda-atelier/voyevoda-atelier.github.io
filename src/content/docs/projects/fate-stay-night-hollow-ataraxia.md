@@ -13,7 +13,9 @@ engine, with the changes that were needed for these two games on Android.
 
 :::caution[Unofficial fan project]
 Not affiliated with or endorsed by TYPE-MOON. No game file and no APK is
-provided. The current official editions are sold on Steam:
+provided, and none will be sent on request. The one exception is the
+launcher icons, which are built on the two games' title logos (see the
+repository's README). The current official editions are sold on Steam:
 [Fate/stay night REMASTERED](https://store.steampowered.com/app/2396980/Fatestay_night_REMASTERED/)
 and
 [Fate/hollow ataraxia REMASTERED](https://store.steampowered.com/app/2396990/Fatehollow_ataraxia_REMASTERED/).
@@ -39,7 +41,19 @@ files to the phone.
   repository and your copy of a game to the game running on a phone.
 - [Building for Android](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/blob/main/docs/port/android.md)
 
+## Known limitations
+
+Most of Fate/stay night's special visual effects are not drawn on Android,
+the mini-games of hollow ataraxia were not tried, and the app is built for
+64-bit ARM phones only. The full list is in the
+[README](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia#known-limitations).
+
 ## How it was done
+
+A personal hobby project: I chose what to port, provided the games, took the
+decisions and tested on my phone; an AI assistant did much of the
+investigation and wrote most of the engine changes, the tools and the
+documentation, under my direction.
 
 - [Overview of the port](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/blob/main/docs/port/README.md)
 - [Engine changes](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/blob/main/docs/port/engine-changes.md): one chapter
