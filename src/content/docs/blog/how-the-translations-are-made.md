@@ -87,11 +87,18 @@ For each translated work:
   own copy of the game;
 - **the translation itself**, line by line with its identifiers, so that a
   correction is a one-line change anyone can propose;
-- **the style sheet, the glossary and the list of choices**;
+- **the style sheet and the list of choices**. Where a choice is hard to
+  judge without the original, the page quotes the short Japanese passage
+  next to its translation and explains the decision;
+- **a bilingual glossary**: each name and recurring term in Japanese, its
+  translation, and a remark when the choice needs one;
+- **the format of the work files**, documented, so that the extraction is
+  easy to reproduce or to rewrite;
 - **the tools**: extraction, checks, and putting the text back.
 
-The original Japanese text is not published: it is the game's script, and
-it belongs to its authors. The tools make up for it. If you own the game,
+The original Japanese text is not published as a whole, and is not sent on
+request: it is the game's script, and it belongs to its authors. Short
+quotations, commented, are the exception. The tools make up for the rest. If you own the game,
 one command gives you the same untranslated work files I started from. From
 there you can translate by hand, in English or in another language, compare
 any line of mine with the original, or keep my translation and refine it.
