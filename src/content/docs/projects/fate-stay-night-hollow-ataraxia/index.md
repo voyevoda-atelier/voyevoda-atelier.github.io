@@ -8,6 +8,9 @@ sidebar:
 
 **Repository:** [voyevoda-atelier/fate-stay-night-hollow-ataraxia](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia)
 
+**The games on VNDB:** [Fate/stay night](https://vndb.org/v11) ·
+[Fate/hollow ataraxia](https://vndb.org/v50)
+
 Play the PC editions of **Fate/stay night [Réalta Nua]** and
 **Fate/hollow ataraxia** on a phone, each as its own app, from the files of
 your own copy. It is a fork of

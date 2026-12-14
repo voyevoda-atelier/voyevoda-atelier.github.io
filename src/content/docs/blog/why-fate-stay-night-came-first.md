@@ -119,3 +119,6 @@ The repository is
 [voyevoda-atelier/fate-stay-night-hollow-ataraxia](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia).
 It contains no game files, apart from launcher icons built on the two
 games' title logos; you bring your own copy.
+
+The games on VNDB: [Fate/stay night](https://vndb.org/v11),
+[Fate/hollow ataraxia](https://vndb.org/v50).

@@ -14,6 +14,8 @@ fixed order, **Fate**, **Unlimited Blade Works** and **Heaven's Feel**, each
 of which follows about two weeks from a different angle and reaches a
 different conclusion. It takes dozens of hours to read.
 
+Releases, staff and cast: [Fate/stay night on VNDB](https://vndb.org/v11).
+
 The game has been reissued several times, and the editions differ a lot:
 
 | Year | Edition | What changed |
@@ -33,6 +35,8 @@ by scene from a map, mixing the continuation of the story with lighter
 episodes around the same cast, and a few mini-games. A voiced PlayStation
 Vita version followed in 2014, and *Fate/hollow ataraxia REMASTERED* came
 out on Switch and Steam in August 2025, with an official English text.
+
+Releases, staff and cast: [Fate/hollow ataraxia on VNDB](https://vndb.org/v50).
 
 ## Which edition this port runs
 

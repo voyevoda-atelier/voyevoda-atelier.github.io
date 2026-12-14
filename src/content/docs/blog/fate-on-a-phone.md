@@ -87,3 +87,6 @@ them. More on the [About](/about/) page.
 The repository is open to contributions. If something does not work for
 you, or if you would like to see another platform or another game, open an
 [issue](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/issues).
+
+The games on VNDB: [Fate/stay night](https://vndb.org/v11),
+[Fate/hollow ataraxia](https://vndb.org/v50).
