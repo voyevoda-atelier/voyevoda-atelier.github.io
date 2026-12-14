@@ -36,7 +36,8 @@ export default defineConfig({
 						{ label: 'All projects', slug: 'projects' },
 						{
 							label: 'Fate/stay night & Fate/hollow ataraxia',
-							slug: 'projects/fate-stay-night-hollow-ataraxia',
+							collapsed: false,
+							items: [{ autogenerate: { directory: 'projects/fate-stay-night-hollow-ataraxia' } }],
 						},
 					],
 				},

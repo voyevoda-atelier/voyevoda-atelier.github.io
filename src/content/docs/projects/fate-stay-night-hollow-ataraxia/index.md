@@ -1,6 +1,9 @@
 ---
 title: Fate/stay night & Fate/hollow ataraxia
 description: Two PC visual novels by TYPE-MOON on Android, each as its own app, from your own copy of the games.
+sidebar:
+  label: Overview
+  order: 1
 ---
 
 **Repository:** [voyevoda-atelier/fate-stay-night-hollow-ataraxia](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia)
@@ -48,6 +51,17 @@ the mini-games of hollow ataraxia were not tried, and the app is built for
 64-bit ARM phones only. The full list is in the
 [README](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia#known-limitations).
 
+## Read more here
+
+- [The two games](/projects/fate-stay-night-hollow-ataraxia/the-games/): what
+  they are, their editions since 2004, and which one the port runs.
+- [The engine](/projects/fate-stay-night-hollow-ataraxia/the-engine/):
+  Kirikiri, Kirikiri Z, Kirikiroid2 and krkr2.
+- [How the port was built](/projects/fate-stay-night-hollow-ataraxia/how-it-was-built/):
+  the method, the order of the work, the decisions.
+- [What the port adds](/projects/fate-stay-night-hollow-ataraxia/what-it-adds/):
+  the engine changes, the tools, and what is left undone.
+
 ## How it was done
 
 A personal hobby project: I chose what to port, provided the games, took the
@@ -64,7 +78,8 @@ documentation, under my direction.
   [Fate/hollow ataraxia](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/blob/main/docs/port/games/fate-hollow-ataraxia.md):
   files to provide, saves and progress, known issues.
 
-On the blog: [Fate/stay night and Fate/hollow ataraxia on a phone](/blog/fate-on-a-phone/).
+On the blog: [Fate/stay night and Fate/hollow ataraxia on a phone](/blog/fate-on-a-phone/)
+and [Why Fate/stay night came first](/blog/why-fate-stay-night-came-first/).
 
 ## Requests and problems
 
