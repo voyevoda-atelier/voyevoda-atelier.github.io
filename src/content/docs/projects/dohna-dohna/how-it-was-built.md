@@ -55,7 +55,8 @@ The fix is about forty lines. Finding where to put them was the work.
 Everything was tested on an emulator set up like the inner screen of my
 foldable phone. Long automated runs of taps and screenshots heat a real
 phone and get in its owner's way. The app and the game were then installed
-on the phone, where no play session is recorded.
+on the phone, where I have played since; those sessions were not part of
+the tests and nothing was recorded from them.
 
 Two things cannot be tested by playing, because there are too many of
 them: almost 60,000 messages of text and over 22,000 voice files. The text

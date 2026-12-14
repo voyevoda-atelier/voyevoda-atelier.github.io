@@ -71,8 +71,9 @@ Android app code it inherits has no licence. The engine and my changes to it
 are under the GNU GPL.
 
 It was tested on an emulator set up like my phone, up to day 4 of the
-story; no play session on the phone itself is recorded. Sound and temperature on a real
-device are not verified.
+story. I have played it on the phone since, but those sessions were not
+part of the tests: sound and temperature on a real device were not
+measured.
 
 ## How it was done
 

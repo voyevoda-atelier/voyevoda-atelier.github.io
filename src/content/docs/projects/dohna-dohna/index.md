@@ -33,13 +33,13 @@ its releases are listed on the game's
 
 | Game | Edition the port targets | Status |
 |---|---|---|
-| Dohna Dohna ~ Let's Do Bad Things Together | English edition by Shiravune, download version, for Windows | Tested on an emulator up to day 4 of the story; installed on a phone, where no play session is recorded |
+| Dohna Dohna ~ Let's Do Bad Things Together | English edition by Shiravune, download version, for Windows | Tested on an emulator up to day 4 of the story; I have played it on my phone since, without recorded checks |
 
 Platform: Android. iOS and desktop builds have not been attempted.
 
-Everything was tested on an Android emulator set up like the inner screen
-of a foldable phone. Sound, load and temperature on a real phone are not
-verified.
+The recorded tests were made on an Android emulator set up like the inner
+screen of a foldable phone. I have played the game on my phone since, but
+sound, load and temperature there were not measured.
 
 ## Using it
 
@@ -85,7 +85,7 @@ GitHub fork of the project it builds on, and its README says this plainly.
 
 A personal hobby project: I chose what to port, provided the game and made
 the decisions; the checks were made on an emulator set up like my phone, on
-which the app and the game were then installed. An AI assistant did much of
+which I have played the game since. An AI assistant did much of
 the investigation and wrote most of the engine changes, the tools and the
 documentation, under my direction.
 

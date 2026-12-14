@@ -43,8 +43,8 @@ learned, the chapters of changes, the decisions, and the Android build.
 
 ## What is left undone
 
-- **No play session on a real phone is recorded.** Sound, load and
-  temperature there are not verified.
+- **Nothing was measured on a real phone.** I have played the game on
+  mine, but sound, load and temperature there were not recorded.
 - The "Matching" phase and everything after day 4 of the story were not
   reached, and the opening movie was not watched to the end.
 - Loading a game saved on Windows was not tried.
