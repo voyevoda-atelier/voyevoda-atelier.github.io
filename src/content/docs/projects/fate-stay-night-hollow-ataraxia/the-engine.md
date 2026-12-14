@@ -10,10 +10,9 @@ all. The port did not rewrite the games; it repaired an engine.
 
 ## Kirikiri
 
-Kirikiri is an engine written by W.Dee, first released in 1998 and used by a
-large share of Japanese visual novels of the 2000s. Kirikiri 2 was a
-rewrite of the first version, and it is the engine Fate/stay night shipped
-with in 2004.
+Kirikiri is an engine written by W.Dee, begun in 1998 and widely used for
+Japanese visual novels, amateur and commercial. Kirikiri 2, its second
+generation, is the engine Fate/stay night shipped with in 2004.
 
 A Kirikiri game is mostly data, which is what makes it portable:
 
@@ -62,7 +61,7 @@ why krkr2 was chosen over the alternatives is in the repository's
 ## What this taught me about porting a Kirikiri game
 
 The repository keeps a list of lessons for anyone who wants to port another
-Kirikiri game with krkr2. The ones that cost the most time:
+Kirikiri game with krkr2. Four of them:
 
 - **Say you are Kirikiri Z when the scripts expect it.** Otherwise they
   take another path, or call features that do not exist.

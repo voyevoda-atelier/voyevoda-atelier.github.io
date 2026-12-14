@@ -47,8 +47,8 @@ files to the phone.
 ## Known limitations
 
 Most of Fate/stay night's special visual effects are not drawn on Android,
-the mini-games of hollow ataraxia were not tried, and the app is built for
-64-bit ARM phones only. The full list is in the
+the mini-games of hollow ataraxia were not tried, and only 64-bit ARM
+phones have been tested. The full list is in the
 [README](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia#known-limitations).
 
 ## Read more here

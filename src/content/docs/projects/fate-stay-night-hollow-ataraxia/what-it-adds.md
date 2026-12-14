@@ -57,8 +57,8 @@ and no key in them:
 - **The special visual effects.** Most of Fate/stay night's effects (smudge,
   noise, haze, sparks and others) are not drawn on Android.
 - **A ready-made app.** There is no APK; you build it.
-- **Other platforms.** Android only for now, 64-bit ARM. iOS and a desktop
-  build have not been attempted.
+- **Other platforms.** Android only for now, and only 64-bit ARM has been
+  tested. iOS and a desktop build have not been attempted.
 - **Certainty everywhere.** The mini-games and the music test of hollow
   ataraxia were never opened, and 49 voice references in Fate/stay night
   resolve to no file, for a reason that was not found.

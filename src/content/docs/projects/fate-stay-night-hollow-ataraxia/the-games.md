@@ -11,17 +11,18 @@ sidebar:
 Japan on 30 January 2004. It was the studio's first commercial release.
 It tells one story three times: the reader goes through three routes in a
 fixed order, **Fate**, **Unlimited Blade Works** and **Heaven's Feel**, each
-of which follows the same two weeks from a different angle and reaches a
-different conclusion. The whole takes several dozen hours to read.
+of which follows about two weeks from a different angle and reaches a
+different conclusion. It takes dozens of hours to read.
 
 The game has been reissued several times, and the editions differ a lot:
 
 | Year | Edition | What changed |
 |---|---|---|
 | 2004 | Fate/stay night, Windows | The original. An adult game, without voices. |
-| 2007 | Fate/stay night [Réalta Nua], PlayStation 2 | All-ages version: the adult scenes are replaced, the cast is fully voiced, and new material is added, including a final episode. |
-| 2011 | Réalta Nua, Windows | The PlayStation 2 version brought back to PC, sold as three parts, one per route. |
-| 2012 | Réalta Nua, PlayStation Vita | New animated openings by ufotable and a rearranged soundtrack. |
+| 2007 | Fate/stay night [Réalta Nua], PlayStation 2 | A version without the adult scenes: they are replaced, the cast is fully voiced, and new material is added, including a final episode. |
+| 2011–2012 | Réalta Nua, Windows | The PlayStation 2 version brought back to PC, sold as three downloads, one per route. |
+| 2012 | Réalta Nua, PlayStation Vita | New animated openings by ufotable and a remastered soundtrack. |
+| 2015 | Réalta Nua, iOS and Android | The official phone edition, in Japanese, still distributed today. |
 | 2024 | Fate/stay night REMASTERED, Switch and Steam | Based on the Vita version. The first official release in English. |
 
 ## Fate/hollow ataraxia
@@ -38,16 +39,17 @@ out on Switch and Steam in August 2025, with an official English text.
 The port does not run the REMASTERED editions. It runs the older PC
 editions, with the patches the community built around them over the years:
 
-- **Fate/stay night**: the 2011 Windows edition of Réalta Nua, with the
+- **Fate/stay night**: the Windows edition of Réalta Nua, with the
   community *Ultimate Edition* patch. That patch gathers in one place HD
   images, an English translation, the Vita openings and soundtrack, and
   support for Kirikiri engines on Android.
 - **Fate/hollow ataraxia**: the Windows edition, with the community English
   patch and the patch that adds the PlayStation Vita voices.
 
-These are the editions I own and the ones I wanted to read on a phone. The
-port has not been tried with the REMASTERED editions, which are a different
-build of the games.
+These are the editions the port was made for. An official phone edition of
+Fate/stay night exists, but only in Japanese; the REMASTERED editions, in
+English, are not on phones. The port has not been tried with them: they run
+on a different engine.
 
 If you do not own the games, the editions on sale today are
 [Fate/stay night REMASTERED](https://store.steampowered.com/app/2396980/Fatestay_night_REMASTERED/)

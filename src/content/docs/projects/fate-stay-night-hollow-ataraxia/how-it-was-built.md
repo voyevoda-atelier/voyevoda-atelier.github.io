@@ -7,7 +7,7 @@ sidebar:
 
 ## The starting point
 
-The goal was narrow: read the PC edition of Fate/stay night I own, with the
+The goal was narrow: read the PC edition of Fate/stay night, with the
 Ultimate Edition patch, on my phone, as an app that opens straight into the
 game. Fate/hollow ataraxia came second, once the first one worked.
 
@@ -19,7 +19,7 @@ other candidates and the reasons are in the repository's
 
 ## The method
 
-The same loop, twenty times:
+The same loop, again and again:
 
 1. Run the game until it stops, misbehaves or wastes the battery.
 2. Find the cause, in the engine's log, in the game's scripts or in the
@@ -27,9 +27,9 @@ The same loop, twenty times:
 3. Fix the engine, never the game.
 4. Check the fix, and write down where it was checked.
 
-Each change is one commit and one chapter of documentation with four parts:
-the symptom, the cause, the fix, and a **Checked** line that says on what
-device it was verified, or that it was not. When a measurement was made on
+Each change is one commit and one chapter of documentation: the symptom,
+the cause when one had to be found, the fix, and a **Checked** line that
+says on what device it was verified, or that it was not. When a measurement was made on
 an emulator, the chapter says so.
 
 The game's files are never modified. The one script bug that had to be
@@ -43,18 +43,20 @@ The port was done in November 2026.
 - **Getting to the title screen.** With the patch's HD archive the game was
   killed for using too much memory, then stopped on features of Kirikiri Z
   that the engine did not have. First on an emulator, on 12 and 13 November.
-- **A real app.** One app per game, which finds the game's folder and starts
-  it, instead of a generic launcher with a file browser.
-- **Getting past the prologue.** The opening movie left the game waiting on
-  a blank screen.
-- **Making it pleasant.** From here the work moved to the phone: heat and
-  start-up time, a hover that stayed after a touch, the engine's menu in
-  landscape, fonts that were cut off or not found, the refresh rate.
-- **A second game.** Fate/hollow ataraxia brought its own problems: voices
-  in a format the engine could not decode, archives that are encrypted, a
-  gallery that crashed on a touch screen. An attempt on a third game from
-  the same studio added the support for Japanese text encodings and one
-  plugin before it was set aside.
+- **A real app.** An app that finds the game's folder and starts it,
+  instead of a generic launcher with a file browser.
+- **Getting past the prologue.** From here the work moved to the phone. The
+  opening movie left the game waiting on a blank screen.
+- **Making it pleasant.** Heat and start-up time, a hover that stayed after
+  a touch, the engine's menu in landscape, fonts that were clipped or not
+  found, the refresh rate.
+- **Another game, set aside.** An attempt on another visual novel from the
+  same studio added the support for Shift-JIS and GBK text and one plugin,
+  before that game was set aside.
+- **Fate/hollow ataraxia.** It brought its own problems: voices in a format
+  the engine could not decode, archives that are encrypted, a gallery that
+  crashed on a touch screen. It is also when the single app became one app
+  per game.
 - **Quitting.** The last engine change: both games froze when asked to quit.
 
 The publication came a month later, on 14 December 2026, after the
@@ -64,7 +66,7 @@ documentation had been written and reviewed.
 
 - **One app per game**, each with its own name, icon and data folder.
 - **You provide the game files**, in a folder on the phone's storage. The
-  app asks for access to it, and nothing is downloaded.
+  app asks for access to it.
 - **Script fixes live next to the game**, in an archive of their own, not
   inside the game's archives.
 - **No decryption key in the code.** The archives of hollow ataraxia are
