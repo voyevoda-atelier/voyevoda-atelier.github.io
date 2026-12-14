@@ -42,22 +42,28 @@ to guess what it was.
 2. **Style sheet and glossary, before the first line.** The style sheet
    fixes the register, honorifics, name order, and the voice of each main
    character: how formal they are, verbal tics, how they refer to themselves.
-   The glossary fixes names and recurring terms. The decisions in both are mine, and
-   both grow as the work goes on.
-3. **Translation in batches.** An AI assistant translates scene by scene,
-   with the style sheet, the glossary and the translation of the scenes
-   before it. When the
+   The glossary fixes names and recurring terms. The main decisions in both
+   are mine; the rest are defaults set during the work, marked as such and
+   open to revision, and both grow as the work goes on.
+3. **Translation in batches.** An AI assistant translates batch by batch
+   (a batch is a day of the story or a few scenes), with the style sheet and
+   the glossary. Batches can be translated in parallel, so a batch does not
+   always see the translation of the one before it; the review and the
+   harmonisation pass are there to catch what drifts. When the
    order of the file is not the order on screen (choices, branches, text
    shared by several routes), the translator also gets the flow of the
-   scene. A pilot batch showed why: without it, the reply that follows a
-   choice gets attached to the wrong question.
+   scene. A pilot batch showed why: the translator's own notes paired
+   replies with the wrong option.
 4. **Independent review against the Japanese.** A second AI pass, which has
    not seen the reasoning of the first, reviews each batch against the
    original (in full for the first batches, then by samples: all menus and
    choices, every line the translator flagged, a share of the rest) and
    reports what it can verify: mistranslations, a character out
-   of voice, a term that departs from the glossary. The whole text is
-   reviewed once more before a translation is published. The reviewer does
+   of voice, a term that departs from the glossary. Before a
+   translation is published, every line not yet compared with the original
+   is reviewed in its turn, so that each line has been checked against the
+   Japanese at least once. A line corrected after its review is not always
+   reviewed again; each project says so. The reviewer does
    not correct anything itself; the corrections are a separate step, so that every
    change can be traced to a reported problem.
 5. **Automatic checks.** A checker verifies what a machine can verify
@@ -90,14 +96,19 @@ if the publisher asks.
 For each translated work:
 
 - **the patch**, which contains the translated text only and applies to your
-  own copy of the game;
+  own copy of the game; when a patch file could not be made without the
+  game's own data (its commands, its images), what is published instead is
+  the tool that builds it on your machine from your own copy;
 - **the translation itself**, line by line with its identifiers, so that a
-  correction is a one-line change anyone can propose;
+  correction is a one-line change anyone can propose (in an adult game, the
+  lines of the explicit scenes may be kept in an archive in the same folder
+  rather than in the plain-text files);
 - **the translation choices**. Where a choice is hard to judge without the
   original, the page quotes a short Japanese passage
   next to its translation and explains the decision;
-- **a bilingual glossary**: each name and recurring term in Japanese, its
-  translation, and a remark when the choice needs one;
+- **a bilingual glossary**: each name and recurring term in Japanese and
+  its translation; the choices that need a remark are explained on the
+  choices page;
 - **the format of the work files**, documented, so that the extraction is
   easy to reproduce or to rewrite;
 - **the tools**: extraction, checks, and putting the text back.

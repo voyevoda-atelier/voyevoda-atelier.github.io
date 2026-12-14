@@ -49,6 +49,11 @@ export default defineConfig({
 							collapsed: true,
 							items: [{ autogenerate: { directory: 'projects/dohna-dohna' } }],
 						},
+						{
+							label: 'PRIME GIRL',
+							collapsed: true,
+							items: [{ autogenerate: { directory: 'projects/prime-girl' } }],
+						},
 					],
 				},
 				{ label: 'About', slug: 'about' },

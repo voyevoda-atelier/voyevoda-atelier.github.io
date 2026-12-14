@@ -24,7 +24,7 @@ other platforms are possible.
 
 Many visual novels were never translated and are close to unknown outside
 Japan. The second aim of the atelier is to make some of them readable
-through AI-assisted translation, published as a patch for people who own the game.
+through AI-assisted translation, published as text, with the tools that apply it to a copy of the game you own.
 Accuracy comes first, and the choices every translation has to make are
 written down for each work. The tools are published too, so that anyone who
 owns the game can extract its text and translate by hand, or refine my
