@@ -1,42 +1,70 @@
 ---
 title: About
-description: Who is behind Atelier Voyevoda and how the work is done.
+description: Who is behind Atelier Voyevoda, why phones, and how the work is done.
 ---
 
-I go by **Voyevoda**. I read visual novels, many of them Japanese, and most of
-my reading time is on a phone. A good part of my collection only runs on
-Windows, so I started making the games I own run on my phone. Atelier
-Voyevoda is where that work is published.
+I go by **Voyevoda**. I have been a full-stack developer for about ten years,
+and I read visual novels, many of them Japanese. Atelier Voyevoda is where I
+publish what I do with them in my spare time.
 
-It is a hobby, done in spare time. Nothing here is sold, and nothing is
-promised.
+It is a hobby. Nothing here is sold, and nothing is promised.
 
-## What gets published
+## Why phones
 
-- **The work, not the games.** Each project contains an engine, tools and
-  documentation. It contains no game files and links to none: you need your
-  own copy of the game.
-- **No APKs.** You build the app yourself; each project has a step-by-step
-  guide.
-- **The record.** Every project documents what was changed and why, the
-  choices made along the way, and what was verified and what was not. If
-  these projects are of any use in ten years, it will be because of that
-  record.
+I think the phone is the best format for a visual novel. These are long
+works, almost all reading, and you read them the way you read a book: a
+chapter in the evening, a few pages on a train. Yet a large part of the
+medium only runs on Windows, and some of it only on old Windows.
+
+So I port the visual novels I own to my phone, and I intend to keep
+proposing mobile ports. Android comes first because that is what I use;
+other platforms are possible.
+
+## Lesser-known works
+
+Many visual novels were never translated and are close to unknown outside
+Japan. The second aim of the atelier is to share some of them through
+AI-assisted translation, published as a patch for people who own the game,
+with the method and its limits stated.
 
 ## How the work is done
 
-I use an AI assistant. I choose what to port, provide the games, take the
-decisions and check the results on my phone; the assistant does much of the
-investigation and writes most of the code and of the documentation, under my
-direction. Without it I would not have the time for this hobby. I read what
-is published under this name and I answer for it.
+I have very little personal time, and I work with an AI assistant so that
+these projects can move forward at all. The expertise is mine: I choose what
+to port, direct the work, take the technical decisions and check the results
+on my phone. The assistant does much of the investigation and writes most of
+the code and of the documentation, under my direction. I answer for what is
+published under this name.
+
+This is said plainly in every project, because I would rather be clear about
+it than let anyone guess.
+
+## Open to contributions
+
+Everything is published so that other people can use it, check it and build
+on it. Each project documents what was changed and why, the choices made
+along the way, and what was verified and what was not, so that someone else
+can pick it up: fix a bug, correct a translation, port to another platform,
+or reuse the engine work for another game.
+
+Issues and pull requests are welcome on each repository.
+
+## What gets published
+
+- **The work, not the games.** Each project contains an engine or a patch,
+  tools and documentation. It contains no game files and links to none: you
+  need your own copy of the game.
+- **No APKs.** You build the app yourself; each project has a step-by-step
+  guide.
+- **The record.** If these projects are of any use in ten years, it will be
+  because of their documentation.
 
 ## Requests
 
 Each project has an issue tracker on GitHub. Use it to report something that
 does not work, to ask for another platform (iOS, a desktop build), or to
-suggest another visual novel. Whether a game can be ported depends mostly on
-its engine.
+suggest another visual novel to port or to translate. Whether a game can be
+ported depends mostly on its engine.
 
 Please do not post game files, download links or keys.
 

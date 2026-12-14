@@ -72,12 +72,14 @@ what was not.
 
 ## How it was done
 
-In my spare time, with an AI assistant. I chose what to port, provided the
-games, took the decisions and tested on my phone; the assistant did much of
-the investigation and wrote most of the engine changes, the tools and the
-documentation, under my direction. That is how I intend to work on the next
-projects too, and it is said plainly in each of them.
+I am a developer by trade and I have little spare time, so I work with an AI
+assistant; without it this hobby would not move forward. I chose what to
+port, provided the games, took the decisions and tested on my phone; the
+assistant did much of the investigation and wrote most of the engine
+changes, the tools and the documentation, under my direction. That is how I
+intend to work on the next projects too, and it is said plainly in each of
+them. More on the [About](/about/) page.
 
-If something does not work for you, or if you would like to see another
-platform or another game, open an
+The repository is open to contributions. If something does not work for
+you, or if you would like to see another platform or another game, open an
 [issue](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/issues).
