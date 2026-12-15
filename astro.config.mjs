@@ -71,6 +71,14 @@ export default defineConfig({
 							],
 						},
 						{
+							label: 'Marco & The Galaxy Dragon',
+							collapsed: true,
+							items: [
+								{ label: 'The story', link: '/blog/marco-and-the-galaxy-dragon/' },
+								{ autogenerate: { directory: 'projects/marco-and-the-galaxy-dragon' } },
+							],
+						},
+						{
 							label: 'YOU and ME and HER',
 							collapsed: true,
 							items: [

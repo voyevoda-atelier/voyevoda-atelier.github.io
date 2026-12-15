@@ -10,6 +10,7 @@ description: The visual novel ports published by Atelier Voyevoda.
 | [Dohna Dohna](/projects/dohna-dohna/) | Android | xsystem4 (System 4) | Tested on an emulator up to day 4 |
 | [PRIME GIRL](/projects/prime-girl/) | Android, macOS | Driver (Falstaff's engine), rewritten in Rust | On macOS, automated runs reach all 13 endings, in Japanese and in English; menus and saves checked on an Android emulator; a first session played on a phone; complete English translation |
 | [YOU and ME and HER](/projects/you-and-me-and-her/) | Android, macOS | Diesel (Nitroplus's engine), rewritten in C++ | Tested on a Mac and an Android emulator; played on a phone from a Windows save |
+| [Marco & The Galaxy Dragon](/projects/marco-and-the-galaxy-dragon/) | Android | krkr2 (Kirikiri Z) | Checked on an emulator, started on a phone; not yet played to the end; minigames skipped |
 
 Other ports are being prepared. Each one is listed here once its
 repository and its documentation are published.
