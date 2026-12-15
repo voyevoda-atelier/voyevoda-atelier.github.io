@@ -19,6 +19,24 @@ prostitution. The game does not hide it, and neither should this page.
 Readers on VNDB report about 45 hours, much of it spent reading and in menus.
 That suits a phone, if the engine can be made to run there.
 
+## Thirty years of doing it differently
+
+AliceSoft was born of a failure. In the late 1980s a company called Champion Soft decided to
+give up games for adults. Its games for all ages sold so badly that it came close to
+bankruptcy, and in 1989 it went back, under a new name. One of the very first was
+[*Rance*](https://vndb.org/v1414), a role-playing game with an awful man for a hero. It sold
+about 600 copies at first, and that was judged satisfactory.
+
+Rance came back for almost thirty years, until a tenth and last main game in
+[2018](https://vndb.org/v20802). Over that time AliceSoft became one of the giants of adult games in Japan,
+and an odd one: where most of the others told love stories, it made role-playing and
+strategy games. In 2003 it even allowed fans to share a list of its old games for free.
+
+Dohna Dohna came two years after the end of Rance, and it is very much an AliceSoft game: one
+you play as much as you read.
+
+AliceSoft: [official site](https://www.alicesoft.com/), [VNDB](https://vndb.org/p120).
+
 ## A studio with its own computer
 
 AliceSoft has written its own engines for decades, and numbers them. System 3

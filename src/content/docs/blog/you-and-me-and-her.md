@@ -15,7 +15,23 @@ is rated 18+.
 
 That is all I will say about it. This game is best played knowing nothing, and if
 you have not read it, you should do that before reading anything about it,
-including most of the internet. This article is only about its engine.
+including most of the internet. The rest of this article is about the studio and the engine.
+
+## The studio behind it
+
+Nitroplus arrived in February 2000 with
+[*Phantom of Inferno*](https://vndb.org/v45), a story of amnesiac assassins and the
+American mafia, full of carefully drawn guns. It was also the first work of its writer, Gen
+Urobuchi. In 2003 he wrote [*Saya no Uta*](https://vndb.org/v97), a short horror story.
+
+The studio then spread well beyond its own games. With 5pb. it made
+[*Steins;Gate*](https://vndb.org/v2002). Urobuchi wrote *Fate/Zero*, the prequel to
+[Fate/stay night](/blog/fate-stay-night/), with TYPE-MOON. And
+Nitroplus has long held a music festival of its own.
+
+YOU and ME and HER comes from another of its writers, Shimokura Vio, who also directed it.
+
+Nitroplus: [official site](https://www.nitroplus.co.jp/), [VNDB](https://vndb.org/p42).
 
 ## A game inside a program
 

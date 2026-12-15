@@ -29,12 +29,35 @@ pick up on. It has thirteen endings.
 
 It is a game for adults, with sex scenes, which the translation covers.
 
+## Two games, then silence
+
+Falstaff, or teamFALSTAFF as it signed itself, gives 2000 as its first year. VNDB lists
+only two games by it. PRIME GIRL was the first. The second,
+[*PIANOSTRAIN*](https://vndb.org/v17956), came out almost exactly a year later and could
+hardly be further from a cocktail bar: a young Japanese backpacker, somewhere in Europe,
+spends 29 days in a haunted mansion. The same person wrote both, and the same artist drew
+the characters. Each was sold by a different publisher, [TRIFACT](https://vndb.org/p4933)
+and then Frontwing.
+
+They believed in their first game. It had a soundtrack CD, an audio drama and a novel
+that carries on one of its stories, all by the end of February 2002. They were proud of
+the coloured words too: their site gives the idea a name, the "Uh-Huh system". In January
+2003 the team was still putting ringtones and wallpapers online, for the mobile
+phones of the day. After that, we found no other game.
+
+Their site is gone, but the Wayback Machine kept a good part of it, and it is a
+lovely little piece of the Japanese web of 2003.
+
+Falstaff: [archived site](https://web.archive.org/web/20030110120118/http://www.falstaff.jp/top.htm) (in
+Japanese), [VNDB](https://vndb.org/p5451).
+
 ## An engine called "driver"
 
 For Fate there was Kirikiri, known and documented. For WHITE ALBUM 2 and Dohna
 Dohna, other fans had already rebuilt the engine. Here there was nothing. The
-program calls itself a "driver" in its error messages, no other game is known to
-use it, and the usual tools do not recognise its files.
+program calls itself a "driver" in its error messages, and the usual tools do not
+recognise its files. PIANOSTRAIN, by the same programmer and with the same clickable
+words, may well run on it too, but we have not seen its files.
 
 So we started from the files themselves:
 

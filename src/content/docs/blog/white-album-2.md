@@ -29,15 +29,32 @@ different problem from Fate.
 
 ## The studio that named the genre
 
-Leaf has a special place in this story: the term "visual novel" is theirs. Chunsoft
-had its "sound novels"; in 1996, Leaf sold *Shizuku* as a "visual novel", and the
-name stayed.
+Leaf was started in 1994 by friends who had met in high school and shared a
+taste for computers and music. They began by writing music for other companies'
+games. Their own first ones, a strip mahjong and some role-playing games, sold badly.
+
+Then, in 1996, came [*Shizuku*](https://vndb.org/v235), a short, dark story told in
+text over full-screen pictures. Chunsoft had its "sound novels"; Leaf called this a
+"visual novel", and the name stayed, for the whole genre. *Kizuato* followed the same
+year, and in 1997 [*To Heart*](https://vndb.org/v18), a gentle school romance, made Leaf one of the
+big names of the field. The first [*WHITE ALBUM*](https://vndb.org/v236), in 1998, was about
+cheating on someone you love, and not everyone who had liked *To Heart* forgave it.
+
+With its parent company, AQUAPLUS, the group went on to do a bit of everything: a record
+label, a car shop, restaurants, even a small handheld console. Music never left,
+though. One of the founders, Naoya Shimokawa, produced WHITE ALBUM 2, from an
+idea its writer, Fumiaki Maruto, had pitched to him.
+
+Leaf: [official site](https://leaf.aquaplus.jp/), [VNDB](https://vndb.org/p21).
+AQUAPLUS: [official site](https://aquaplus.jp/), [VNDB](https://vndb.org/p87).
+
+## A trace left in the program
 
 Fate runs on Kirikiri, an engine anyone could download and read. Leaf wrote its
 own, and kept it to itself. WHITE ALBUM 2's is a single program, `WA2.exe`, with
 no manual. But it left a trace of its past. Inside the program, the compiler
 recorded where it was built: a folder called `WA2_cc`, and in it a file still named
-`TtT.pdb`, for *Tears to Tiara*, a Leaf game from 2005. The names of that game's
+`TtT.pdb`, for [*Tears to Tiara*](https://vndb.org/v238), a Leaf game from 2005. The names of that game's
 movies are still in there too. The studio had carried the same code from one game
 to the next.
 

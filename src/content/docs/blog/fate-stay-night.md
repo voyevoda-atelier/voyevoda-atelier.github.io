@@ -32,6 +32,22 @@ soundtrack of the Vita version. That is the version I wanted in my pocket.
 It runs there today, from its original files. Most of the credit goes to its
 engine, which turns out to have a better story than I expected.
 
+## A studio that began with a floppy disk
+
+In August 1999, at Comiket, the big Tokyo fair where fans sell what they make,
+a few people were giving away a floppy disk. It held a preview of a visual
+novel, *Tsukihime*, and the name of the group making it: TYPE-MOON. Kinoko Nasu
+wrote, Takashi Takeuchi drew. They had made 300 copies. At the winter fair they
+sold a trial version, 50 copies at 100 yen each.
+
+The full [*Tsukihime*](https://vndb.org/v7) was ready in December 2000, still sold
+at Comiket, and it became a hit. The amateurs founded a company, and for its
+first game took up an old story of Nasu's, from before *Tsukihime*: Fate. Few
+studios have grown so fast. Fate is now films, series and *Fate/Grand Order*, a
+phone game that has earned billions.
+
+TYPE-MOON: [official site](https://typemoon.com/), [VNDB](https://vndb.org/p6).
+
 ## An engine that keeps the game at arm's length
 
 TYPE-MOON's earlier game, Tsukihime, ran on NScripter. For Fate they used

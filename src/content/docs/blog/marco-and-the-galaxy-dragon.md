@@ -22,6 +22,29 @@ full screen, with voices and music.
 It was sold from the start in Japanese, English and Chinese, on Windows, and later
 on the Switch. Never on phones.
 
+## The berserkers of the visual novel
+
+TOKYOTOON is young: the company was founded in March 2018, and works on comics, games and
+anime. Marco is its first visual novel of its own, but not its team's. Hato had already
+made [*Nora to Oujo to Noraneko Heart*](https://vndb.org/v18148) under another name,
+HARUKAZE, with a sequel and an anime to follow.
+
+Just before the release, Hato and the head of the studio, Hiroyuki Kimura, explained
+what they were after in [an interview](https://nlab.itmedia.co.jp/cont/articles/3301352/) (in
+Japanese). Players were leaving for mobile games, which were said to be fun within five
+seconds. So they shut themselves away for two years to make a visual novel that would be
+too. Kimura calls the team the berserkers of the genre. They cut the text and let pictures
+carry the story, more than a thousand of them, with about seventy pieces of music, and
+cartoons for whatever would have been dull to explain. Along the way, the romance went too.
+Hato's favourite cartoon is *The Simpsons*.
+
+Kimura also promised a phone version. Almost seven years later, we have not seen one.
+
+Even the address of [the game's site](https://uyragnigotocr.am/) is a joke: read it
+backwards, and you get its Japanese title, *Marco to Ginga Ryu*.
+
+TOKYOTOON: [official site](https://tokyotoon.jp/), [VNDB](https://vndb.org/p9684).
+
 ## The same engine, sixteen years later
 
 The game runs on **Kirikiri Z**, the modern branch of the engine under
