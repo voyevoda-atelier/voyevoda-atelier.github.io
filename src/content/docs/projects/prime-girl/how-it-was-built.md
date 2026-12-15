@@ -89,9 +89,13 @@ touch, saves and loads, forced stops, background and return. Long
 automated runs heat a real phone and get in the way of using it. The app
 was then installed on my phone, where I have played a first session; after
 it I reported one defect: a touched keyword turned red but looked wrong.
-Its shadow was turning red too, as the original's code does; it now stays
-black, a deliberate difference. Sound, folding, the outer screen and battery use on
-the phone were not recorded as checked.
+The first fix dealt with its shadow, which was turning red too, as the
+original's code does; it now stays black, a deliberate difference. That
+was not enough. The main cause was the height of the text: with Android's
+Japanese font, every letter was drawn too low, so only the top of the word
+changed colour. It was fixed on 15 December and checked on a Mac with that
+font, not on the phone. Sound, folding, the outer screen and battery use
+on the phone were not recorded as checked.
 
 ## Decisions worth knowing
 
