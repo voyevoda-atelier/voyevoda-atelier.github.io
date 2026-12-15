@@ -29,7 +29,7 @@ Accuracy comes first, and the choices every translation has to make are
 written down for each work. The tools are published too, so that anyone who
 owns the game can extract its text and translate by hand, or refine my
 translation. The method and its limits are described in
-[How the translations are made](/blog/how-the-translations-are-made/).
+[How the translations are made](/how-the-translations-are-made/).
 
 ## How the work is done
 

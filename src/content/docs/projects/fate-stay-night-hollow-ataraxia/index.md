@@ -81,8 +81,7 @@ documentation, under my direction.
   [Fate/hollow ataraxia](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/blob/main/docs/port/games/fate-hollow-ataraxia.md):
   files to provide, saves and progress, known issues.
 
-On the blog: [Fate/stay night and Fate/hollow ataraxia on a phone](/blog/fate-on-a-phone/)
-and [Why Fate/stay night came first](/blog/why-fate-stay-night-came-first/).
+The story of this port: [Fate/stay night: how a 1998 engine got it onto my phone](/blog/fate-stay-night/).
 
 ## Requests and problems
 

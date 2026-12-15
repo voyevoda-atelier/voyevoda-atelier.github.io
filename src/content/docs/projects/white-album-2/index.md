@@ -88,7 +88,7 @@ tool and the documentation, under my direction.
 - [Decisions](https://github.com/voyevoda-atelier/white-album-2/blob/main/docs/port/decisions.md): the choices made, with
   their reasons and consequences.
 
-On the blog: [WHITE ALBUM 2 in English on a phone](/blog/white-album-2-in-english-on-a-phone/).
+The story of this port: [WHITE ALBUM 2: the engine with another game's name in it](/blog/white-album-2/).
 
 ## Requests and problems
 

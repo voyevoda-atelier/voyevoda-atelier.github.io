@@ -6,7 +6,7 @@ sidebar:
 ---
 
 The method is the one described in
-[How the translations are made](/blog/how-the-translations-are-made/);
+[How the translations are made](/how-the-translations-are-made/);
 this page says how it was applied to PRIME GIRL.
 
 ## In numbers

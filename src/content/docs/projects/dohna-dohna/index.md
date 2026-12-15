@@ -95,7 +95,7 @@ documentation, under my direction.
 - [Decisions](https://github.com/voyevoda-atelier/dohna-dohna/blob/main/docs/port/decisions.md): the choices made, with
   their reasons and consequences.
 
-On the blog: [Dohna Dohna on a phone: a story that would not advance](/blog/dohna-dohna-on-a-phone/).
+The story of this port: [Dohna Dohna: the day that kept repeating](/blog/dohna-dohna/).
 
 ## Requests and problems
 

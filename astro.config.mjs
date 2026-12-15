@@ -5,6 +5,18 @@ import starlightBlog from 'starlight-blog';
 
 export default defineConfig({
 	site: 'https://voyevoda-atelier.github.io',
+	// One article per game: the former posts lead to the one that replaces them.
+	redirects: {
+		'/blog/fate-on-a-phone': '/blog/fate-stay-night/',
+		'/blog/why-fate-stay-night-came-first': '/blog/fate-stay-night/',
+		'/blog/the-game-that-froze-on-quit': '/blog/fate-stay-night/',
+		'/blog/fixing-a-game-without-touching-its-files': '/blog/fate-stay-night/',
+		'/blog/white-album-2-in-english-on-a-phone': '/blog/white-album-2/',
+		'/blog/dohna-dohna-on-a-phone': '/blog/dohna-dohna/',
+		'/blog/prime-girl-rebuilding-an-engine': '/blog/prime-girl/',
+		'/blog/prime-girl-in-english': '/blog/prime-girl/',
+		'/blog/how-the-translations-are-made': '/how-the-translations-are-made/',
+	},
 	integrations: [
 		starlight({
 			title: 'Atelier Voyevoda',
@@ -20,7 +32,7 @@ export default defineConfig({
 			},
 			plugins: [
 				starlightBlog({
-					title: 'Blog',
+					title: 'Articles',
 					authors: {
 						voyevoda: {
 							name: 'Voyevoda',
@@ -37,25 +49,38 @@ export default defineConfig({
 						{
 							label: 'Fate/stay night & Fate/hollow ataraxia',
 							collapsed: false,
-							items: [{ autogenerate: { directory: 'projects/fate-stay-night-hollow-ataraxia' } }],
+							items: [
+								{ label: 'The story', link: '/blog/fate-stay-night/' },
+								{ autogenerate: { directory: 'projects/fate-stay-night-hollow-ataraxia' } },
+							],
 						},
 						{
 							label: 'WHITE ALBUM 2',
 							collapsed: true,
-							items: [{ autogenerate: { directory: 'projects/white-album-2' } }],
+							items: [
+								{ label: 'The story', link: '/blog/white-album-2/' },
+								{ autogenerate: { directory: 'projects/white-album-2' } },
+							],
 						},
 						{
 							label: 'Dohna Dohna',
 							collapsed: true,
-							items: [{ autogenerate: { directory: 'projects/dohna-dohna' } }],
+							items: [
+								{ label: 'The story', link: '/blog/dohna-dohna/' },
+								{ autogenerate: { directory: 'projects/dohna-dohna' } },
+							],
 						},
 						{
 							label: 'PRIME GIRL',
 							collapsed: true,
-							items: [{ autogenerate: { directory: 'projects/prime-girl' } }],
+							items: [
+								{ label: 'The story', link: '/blog/prime-girl/' },
+								{ autogenerate: { directory: 'projects/prime-girl' } },
+							],
 						},
 					],
 				},
+				{ label: 'How the translations are made', slug: 'how-the-translations-are-made' },
 				{ label: 'About', slug: 'about' },
 			],
 		}),

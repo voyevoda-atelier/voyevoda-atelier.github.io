@@ -123,8 +123,7 @@ technical conclusions and the translation against the Japanese.
 - [How the engine was rebuilt](https://github.com/voyevoda-atelier/prime-girl/blob/main/docs/reconstruction.md)
   and the [decision log](https://github.com/voyevoda-atelier/prime-girl/blob/main/docs/decisions.md)
 
-On the blog: [PRIME GIRL: rebuilding an engine without ever running it](/blog/prime-girl-rebuilding-an-engine/)
-and [PRIME GIRL in English: what was reviewed, and how](/blog/prime-girl-in-english/).
+The story of this project: [PRIME GIRL: rebuilding an engine nobody had written about](/blog/prime-girl/).
 
 ## Requests and problems
 
