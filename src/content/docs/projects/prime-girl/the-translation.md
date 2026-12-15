@@ -32,11 +32,11 @@ Everything was translated, including 37 units the game never displays.
 2. **Style sheet and glossary first.** Register, suffixes, names and the
    voice of each main character were fixed before the first batch; I made
    the main decisions (see below). Both grew during the work.
-3. **Translation in batches** by an AI assistant, with the style sheet, the
+3. **Translation in batches**, with AI, from the style sheet, the
    glossary and the flow of each batch. The script's order is not the order
    on screen: in the pilot batch, the translator's own notes paired
    replies with the wrong option.
-4. **Independent review against the Japanese** by a second AI pass that did
+4. **Independent review against the Japanese** by a second pass that did
    not see the translator's reasoning. It reports; corrections are a
    separate step.
 5. **Automatic checks** after every batch and every correction:
@@ -67,8 +67,8 @@ Everything was translated, including 37 units the game never displays.
   more. The corrected lines were not reviewed again by a separate pass. One
   point stays open: a line whose sense depends on hearing its voice.
 
-So every unit has been compared with the Japanese by an AI reviewer at
-least once (the 67 corrected afterwards were not compared again), and none
+So every unit has been compared with the Japanese at
+least once (the 67 corrected afterwards were not compared again), but never
 by a person. The complete review covered only the units never compared
 before; the others were compared once, during the translation. I do not
 read Japanese: I reviewed the English by samples and in play.

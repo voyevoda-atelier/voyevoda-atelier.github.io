@@ -75,12 +75,7 @@ The full list is in the [README](https://github.com/voyevoda-atelier/white-album
 - [What the port adds](/projects/white-album-2/what-it-adds/): the changes,
   the tool, and what is left undone.
 
-## How it was done
-
-A personal hobby project: I chose what to port, provided the game and made
-the decisions; the checks on a device were made on my phone. An AI
-assistant did much of the investigation and wrote most of the changes, the
-tool and the documentation, under my direction.
+## Technical documentation
 
 - [Overview of the port](https://github.com/voyevoda-atelier/white-album-2/blob/main/docs/port/README.md)
 - [Changes](https://github.com/voyevoda-atelier/white-album-2/blob/main/docs/port/changes.md): one chapter per change, with

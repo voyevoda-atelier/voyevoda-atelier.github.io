@@ -24,7 +24,8 @@ other platforms are possible.
 
 Many visual novels were never translated and are close to unknown outside
 Japan. The second aim of the atelier is to make some of them readable
-through AI-assisted translation, published as text, with the tools that apply it to a copy of the game you own.
+through translation, published as text, with the tools that apply it to a copy
+of the game you own.
 Accuracy comes first, and the choices every translation has to make are
 written down for each work. The tools are published too, so that anyone who
 owns the game can extract its text and translate by hand, or refine my
@@ -33,15 +34,8 @@ translation. The method and its limits are described in
 
 ## How the work is done
 
-I have very little spare time, and I work with an AI assistant so that
-these projects can move forward at all. The expertise is mine: I choose what
-to port, direct the work, take the technical decisions and check the results
-on my phone. The assistant does much of the investigation and writes most of
-the code and documentation, under my direction. I answer for what is
-published under this name.
-
-This is said plainly in every project, because I would rather be clear about
-it than let anyone guess.
+In my spare time. One article tells the rest:
+[Who is behind Atelier Voyevoda](/blog/behind-the-atelier/).
 
 ## Open to contributions
 

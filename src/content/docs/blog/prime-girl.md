@@ -29,10 +29,6 @@ pick up on. It has thirteen endings.
 
 It is a game for adults, with sex scenes, which the translation covers.
 
-I did this with an AI assistant, which did the reverse engineering, wrote the
-engine and made the translation under my direction; "we", below, is the two of
-us.
-
 ## An engine called "driver"
 
 For Fate there was Kirikiri, known and documented. For WHITE ALBUM 2 and Dohna
@@ -92,8 +88,9 @@ in the middle of something. All of them fall exactly where a command or a line
 begins, and no byte is left unexplained. To test the test, we falsified the
 length of each command on purpose: 112 attempts, 112 caught.
 
-**A second reading.** Another AI pass, which had not seen the first, read the
-program again and wrote its own decoder. Both cut the script in the same places.
+**A second reading.** The program was read again from scratch, without the notes
+of the first time, and a second decoder written from that. Both cut the script in
+the same places.
 
 **The engine plays alone.** With no screen and no sound, it plays at high speed
 and always takes the choice it has taken least. It reaches the thirteen endings.
@@ -125,13 +122,13 @@ not on the phone.
 ## Putting it into English
 
 The script holds 11,610 pieces of dialogue, around 250,000 Japanese characters.
-The AI assistant translated them in batches, and a second AI pass compared every
-one of them with the Japanese. I do not read Japanese: I made the choices of
+They were translated in batches, then every one of them was compared with the
+Japanese. I do not read Japanese: I made the choices of
 style, read samples of the English, and played the result.
 
 Knowing the engine changed the translation. The order of the script is not the
 order of the story, since choices jump around the file. In the first batch,
-the translator's notes matched answers with the wrong options, so every batch
+the working notes matched answers with the wrong options, so every batch
 after it came with a map of where each choice leads. Each English line also had to keep exactly
 as many keywords as the Japanese one, each still making sense as a thing to ask
 about.

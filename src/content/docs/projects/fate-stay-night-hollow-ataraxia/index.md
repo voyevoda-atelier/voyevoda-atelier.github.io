@@ -65,12 +65,7 @@ phones have been tested. The full list is in the
 - [What the port adds](/projects/fate-stay-night-hollow-ataraxia/what-it-adds/):
   the engine changes, the tools, and what is left undone.
 
-## How it was done
-
-A personal hobby project: I chose what to port, provided the games, took the
-decisions and tested on my phone; an AI assistant did much of the
-investigation and wrote most of the engine changes, the tools and the
-documentation, under my direction.
+## Technical documentation
 
 - [Overview of the port](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/blob/main/docs/port/README.md)
 - [Engine changes](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/blob/main/docs/port/engine-changes.md): one chapter

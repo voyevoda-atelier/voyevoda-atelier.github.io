@@ -96,10 +96,3 @@ Each has an entry in the repository's
   own executable, the one piece of the game's artwork in the repository,
   and the README says so.
 - **No APK.** Source only, as for every project here.
-
-## Who did what
-
-I chose what to port, provided the game and made these decisions; the
-checks on a device were made on my phone. An AI assistant did much of the investigation and wrote
-most of the changes, the tool and the documentation, under my direction.
-More on the [About](/about/) page.

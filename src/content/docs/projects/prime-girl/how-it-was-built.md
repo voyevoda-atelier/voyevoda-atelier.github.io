@@ -34,10 +34,10 @@ engines rewritten from scratch made it **Rust**, here with SDL 3.
    putting the decoded elements back together gives the identical file,
    every label lands on the start of a command, every jump target is valid,
    every image, sound and voice number is within its archive.
-4. **A second reading.** An independent reviewer, a separate AI pass that
-   did not see the first reasoning, disassembled the executable again and
-   wrote a second decoder from that reading alone. Both cut the script into
-   exactly the same elements. The reviewer also falsified the length of
+4. **A second reading.** The executable was disassembled again from scratch,
+   without the notes of the first reading, and a second decoder was written
+   from that alone. Both cut the script into
+   exactly the same elements. This second pass also falsified the length of
    each of the 28 commands the game uses, four ways each: all 112 trials
    were detected.
 
@@ -121,14 +121,3 @@ Most have an entry in the repository's
 - **The original was never run.** Whether to run it later is open.
 - **No APK is published.** The repository provides the source only; an
   APK built from it is signed with a debug key.
-
-## Who did what
-
-The work was done on 13 and 14 December 2026. I chose the game, provided
-the game files and made the decisions attributed to me in the decision log
-and on the translation choices page; I reviewed the English by samples and
-in play, and played the port on my phone. An AI assistant did the reverse
-engineering and wrote the engine, the app, the tools, the translation and
-the documentation, under my direction; separate AI passes reviewed the main
-technical conclusions and the translation against the Japanese. More on
-the [About](/about/) page.

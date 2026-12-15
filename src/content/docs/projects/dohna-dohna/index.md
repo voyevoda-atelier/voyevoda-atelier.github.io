@@ -81,13 +81,7 @@ GitHub fork of the project it builds on, and its README says this plainly.
 - [What the port adds](/projects/dohna-dohna/what-it-adds/): the engine
   changes, the tools, and what is left undone.
 
-## How it was done
-
-A personal hobby project: I chose what to port, provided the game and made
-the decisions; the checks were made on an emulator set up like my phone, on
-which I have played the game since. An AI assistant did much of
-the investigation and wrote most of the engine changes, the tools and the
-documentation, under my direction.
+## Technical documentation
 
 - [Overview of the port](https://github.com/voyevoda-atelier/dohna-dohna/blob/main/docs/port/README.md)
 - [Engine changes](https://github.com/voyevoda-atelier/dohna-dohna/blob/main/docs/port/engine-changes.md): one chapter

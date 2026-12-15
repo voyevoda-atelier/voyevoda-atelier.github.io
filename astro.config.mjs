@@ -71,6 +71,14 @@ export default defineConfig({
 							],
 						},
 						{
+							label: 'YOU and ME and HER',
+							collapsed: true,
+							items: [
+								{ label: 'The story', link: '/blog/you-and-me-and-her/' },
+								{ autogenerate: { directory: 'projects/you-and-me-and-her' } },
+							],
+						},
+						{
 							label: 'PRIME GIRL',
 							collapsed: true,
 							items: [

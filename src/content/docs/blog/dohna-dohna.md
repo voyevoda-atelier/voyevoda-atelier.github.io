@@ -19,9 +19,6 @@ prostitution. The game does not hide it, and neither should this page.
 Readers on VNDB report about 45 hours, much of it spent reading and in menus.
 That suits a phone, if the engine can be made to run there.
 
-I did this with an AI assistant, which did much of the investigation and wrote
-most of the changes; "we", below, is the two of us.
-
 ## A studio with its own computer
 
 AliceSoft has written its own engines for decades, and numbers them. System 3

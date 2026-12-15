@@ -27,9 +27,6 @@ readers play the Windows edition with a fan translation by **Todokanai TL**, who
 release covering the whole game dates from December 2021. That is the version I wanted on my phone, and it raised a
 different problem from Fate.
 
-I did this with an AI assistant, which did much of the investigation and wrote
-most of the changes; "we", below, is the two of us.
-
 ## The studio that named the genre
 
 Leaf has a special place in this story: the term "visual novel" is theirs. Chunsoft

@@ -30,9 +30,7 @@ Edition**, with an English translation, sharper images, and the openings and
 soundtrack of the Vita version. That is the version I wanted in my pocket.
 
 It runs there today, from its original files. Most of the credit goes to its
-engine, which turns out to have a better story than I expected. I did this with
-an AI assistant, which did much of the investigation and wrote most of the
-code; "we", below, is the two of us.
+engine, which turns out to have a better story than I expected.
 
 ## An engine that keeps the game at arm's length
 

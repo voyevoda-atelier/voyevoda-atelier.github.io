@@ -107,15 +107,7 @@ and the Rust libraries keep their own licences, listed in the repository's
 - [What the project adds](/projects/prime-girl/what-it-adds/): the engine,
   the app, the tools, the documentation, and what is left undone.
 
-## How it was done
-
-A personal hobby project. I chose the game, provided the game files and
-made the decisions recorded as mine in the repository; I reviewed the
-English by samples and in play, and played the port on my phone, where I
-reported the first defect. An AI assistant did the reverse engineering and
-wrote the engine, the app, the tools, the translation and the
-documentation, under my direction; separate AI passes reviewed the main
-technical conclusions and the translation against the Japanese.
+## Technical documentation
 
 - [Overview of the documentation](https://github.com/voyevoda-atelier/prime-girl/blob/main/docs/README.md)
 - [The original engine](https://github.com/voyevoda-atelier/prime-girl/blob/main/docs/original-engine.md)

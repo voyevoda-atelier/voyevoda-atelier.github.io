@@ -1,11 +1,12 @@
 ---
 title: How the translations are made
-description: How Atelier Voyevoda translates lesser-known visual novels with the help of AI, what keeps the result accurate, and where the limits are.
+description: How Atelier Voyevoda translates lesser-known visual novels, what keeps the result accurate, and where the limits are.
 ---
 
 Some visual novels will never be translated, because nobody will pay for it.
-The atelier translates a few of them with the help of AI. I do not read
-Japanese, so the method matters more than the tool.
+I translate a few of them with AI, for
+[the reasons given here](/blog/behind-the-atelier/). I do not read Japanese, so the
+method matters more than the tool.
 
 ## Errors and choices
 
@@ -26,10 +27,10 @@ the translation. You may disagree with it; you should never have to guess it.
    give the original file, byte for byte.
 2. **Deciding the voice.** A style sheet fixes the register, the names and how
    each main character speaks. I make the main decisions.
-3. **Translating in batches.** An AI assistant translates a day of the story or a
-   few scenes at a time. It is told where each choice leads, because the order of
+3. **Translating in batches.** The work goes by a day of the story or a few
+   scenes at a time, with a map of where each choice leads, because the order of
    the file is often not the order on screen.
-4. **Comparing with the Japanese.** A second AI pass, which has not seen the
+4. **Comparing with the Japanese.** A second pass, which has not seen the
    first one's reasoning, looks for mistakes and reports them. Before anything is
    published, every line has been compared with the original at least once.
 5. **Checking what a machine can check.** No line missing, the engine's codes

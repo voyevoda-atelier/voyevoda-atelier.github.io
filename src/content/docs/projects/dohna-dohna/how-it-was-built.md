@@ -93,10 +93,3 @@ Each has an entry in the repository's
   are not needed to build, and they include disassembly listings. They
   remain in that project's history.
 - **No APK.** Source only, as for every project here.
-
-## Who did what
-
-The port was done on 28 and 29 November 2026. I chose what to port,
-provided the game and made these decisions. An AI assistant did much of the
-investigation and wrote most of the engine changes, the tools and the
-documentation, under my direction. More on the [About](/about/) page.

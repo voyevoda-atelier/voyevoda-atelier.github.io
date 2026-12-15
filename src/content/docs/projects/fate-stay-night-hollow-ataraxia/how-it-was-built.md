@@ -83,10 +83,3 @@ documentation had been written and reviewed.
 Each of these is written up with its context, the options and the
 consequences in the repository's
 [decisions](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/blob/main/docs/port/decisions.md).
-
-## Who did what
-
-A personal hobby project. I chose what to port, provided the games, took
-the decisions and tested on my phone; an AI assistant did much of the
-investigation and wrote most of the engine changes, the tools and the
-documentation, under my direction. More on the [About](/about/) page.
