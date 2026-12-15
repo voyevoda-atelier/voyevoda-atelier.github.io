@@ -103,6 +103,6 @@ version 0.2.0 of re:Lain, and everything in it can be changed from the game's me
 
 The code of the mod is in
 [the repository](https://github.com/voyevoda-atelier/quick-lain).
-[The project's page](/projects/serial-experiments-lain/) says what it does and where it stands. You need
+[The project's page](/projects/serial-experiments-lain/) says what it does and what you need. You need
 [re:Lain](https://github.com/VandalsEmpire/lain-psx-decompiled-android) and your own
 discs of the game.
