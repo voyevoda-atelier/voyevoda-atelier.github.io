@@ -118,17 +118,11 @@ picking its own choices. Nearly every scene file was started on its own, and mor
 than half of them were also reached by playing. Those runs found the functions still missing,
 and a crash that struck at random when saving.
 
-## Where it stands
+## On a phone
 
 It runs on Android and on a Mac, with the Steam edition. On my phone, I loaded one
-of my Windows saves, played on and saved.
-
-It has never been compared side by side with the Windows game on a screen, so the
-look of some effects comes from formulas alone. The JAST USA edition has not been
-tried.
-
-The same approach could work for other games built on Diesel. How far it would go
-depends on what they use that this one does not.
+of my Windows saves, played on and saved. The same approach could work for other games
+built on Diesel.
 
 ---
 

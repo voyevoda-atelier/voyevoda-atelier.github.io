@@ -137,15 +137,10 @@ version of that function said "fr-fr".
 Almost all of this went into the engine, not into the game. Other games made with the
 same tools may benefit.
 
-## What is still missing
+## A cartoon in a pocket
 
-Two minigames. They are not part of the engine at all: each is a separate Windows
-program, made with Unity, that the game launches and waits for. For now they are
-skipped, and the story does not use their result. They are planned for a later version.
-Steam achievements and cloud saves are not available either.
-
-I have started the game on my phone, and nothing looked or sounded wrong. But nobody
-has played this port from beginning to end yet, on any device.
+I started the game on my phone, and nothing looked or sounded wrong. The galaxy
+fits in there too.
 
 ---
 

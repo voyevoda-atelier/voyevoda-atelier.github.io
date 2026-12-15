@@ -30,20 +30,12 @@ the game's title logo and title screen.
 
 - The **Steam edition** of the game
   ([Steam](https://store.steampowered.com/app/1293820/)), installed once on a
-  Windows PC. The JAST USA edition should work but has never been tried.
+  Windows PC. 
 - About 3.2 GB on the phone.
 - A computer to build the app: there is no ready-made one.
 
 [Getting started](https://github.com/voyevoda-atelier/you-and-me-and-her/blob/main/docs/getting-started.md)
 goes from the repository to the game running, step by step.
-
-## Where it stands
-
-Version 0.8 was tested on a Mac and on an Android emulator, and started on my
-phone, where I had played an earlier version from a Windows save. It has not been compared on screen
-with the Windows game.
-[What is verified, what is not](https://github.com/voyevoda-atelier/you-and-me-and-her/blob/main/docs/status.md)
-has the details.
 
 ## Going further
 

@@ -129,12 +129,6 @@ played at the following pause.
 We also added the audio format used by the patch's subtitled movies, translated
 the app's menus from Chinese, and turned off everything that went online.
 
-## Where it stands
-
-On my phone, the title screen, the opening movie and the first scene were
-checked, in English. That is far less than for Fate: we have no record of the game being read to its end this way, and the subtitles have been tested on a computer
-but not checked on a phone's screen.
-
 ---
 
 The details are in

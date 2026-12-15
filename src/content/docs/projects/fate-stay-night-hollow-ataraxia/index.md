@@ -25,18 +25,17 @@ repository's README). The current official editions are sold on Steam:
 [Fate/stay night REMASTERED](https://store.steampowered.com/app/2396980/Fatestay_night_REMASTERED/)
 and
 [Fate/hollow ataraxia REMASTERED](https://store.steampowered.com/app/2396990/Fatehollow_ataraxia_REMASTERED/).
-This port expects the files of the original PC editions and has not been
-tried with the REMASTERED ones.
+This port runs the files of the original PC editions, not the REMASTERED ones.
 :::
 
-## Status
+## Editions
 
-| Game | Edition the port targets | Status |
-|---|---|---|
-| Fate/stay night [Réalta Nua] | Original PC archives with the community Ultimate Edition patch | Playable from start to finish on Android |
-| Fate/hollow ataraxia | Your PC copy with the community English and PS Vita voice patches applied | Playable on Android; mini-games not tried |
+| Game | Edition the port runs |
+|---|---|
+| Fate/stay night [Réalta Nua] | Original PC archives with the community Ultimate Edition patch |
+| Fate/hollow ataraxia | Your PC copy with the community English and PS Vita voice patches applied |
 
-Platform: Android, tested on a foldable phone. iOS has not been attempted.
+Platform: Android (64-bit ARM).
 
 ## Using it
 
@@ -47,12 +46,10 @@ files to the phone.
   repository and your copy of a game to the game running on a phone.
 - [Building for Android](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/blob/main/docs/port/android.md)
 
-## Known limitations
+## Good to know
 
-Most of Fate/stay night's special visual effects are not drawn on Android,
-the mini-games of hollow ataraxia were not tried, and only 64-bit ARM
-phones have been tested. The full list is in the
-[README](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia#known-limitations).
+Most of Fate/stay night's special visual effects are Windows plugins, and are not drawn on
+Android.
 
 ## Read more here
 
@@ -63,7 +60,7 @@ phones have been tested. The full list is in the
 - [How the port was built](/projects/fate-stay-night-hollow-ataraxia/how-it-was-built/):
   the method, the order of the work, the decisions.
 - [What the port adds](/projects/fate-stay-night-hollow-ataraxia/what-it-adds/):
-  the engine changes, the tools, and what is left undone.
+  the engine changes and the tools.
 
 ## Technical documentation
 

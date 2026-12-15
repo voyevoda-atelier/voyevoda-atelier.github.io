@@ -93,9 +93,7 @@ The first fix dealt with its shadow, which was turning red too, as the
 original's code does; it now stays black, a deliberate difference. That
 was not enough. The main cause was the height of the text: with Android's
 Japanese font, every letter was drawn too low, so only the top of the word
-changed colour. It was fixed on 15 December and checked on a Mac with that
-font, not on the phone. Sound, folding, the outer screen and battery use
-on the phone were not recorded as checked.
+changed colour. It was fixed on 15 December.
 
 ## Decisions worth knowing
 

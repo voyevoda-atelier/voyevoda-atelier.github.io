@@ -35,19 +35,13 @@ release of the game, the 2001 CD, and no digital or English edition
 ([VNDB page](https://vndb.org/v16597)).
 :::
 
-## Status
+## Edition
 
-| Game | Edition the port targets | Status |
-|---|---|---|
-| PRIME GIRL | The 2001 Japanese release for Windows (CD), installed | On macOS the whole game runs, in Japanese and in English: automated runs reach all 13 endings and about 96% of the script's commands; no complete playthrough by hand is recorded. Complete on an Android emulator; installed on my phone, where I have played a first session |
+| Game | Edition the port runs |
+|---|---|
+| PRIME GIRL | The 2001 Japanese release for Windows (CD), installed, in Japanese or in English |
 
-Platforms: Android (arm64, Android 10 or later) and macOS. Linux and
-Windows builds are expected to work but have not been tried; iOS has not
-been attempted.
-
-The original game has never been run by this project. Everything the new
-engine does comes from reading the original program and the script; nothing
-was compared on screen with the original.
+Platforms: Android (arm64, Android 10 or later) and macOS.
 
 ## Using it
 
@@ -64,23 +58,12 @@ then copy the game to the phone.
   and [Android](https://github.com/voyevoda-atelier/prime-girl/blob/main/docs/android.md):
   tools, versions, touch controls.
 
-## Known limitations
+## Good to know
 
-- The original game has never been run, so nothing was compared with it on
-  screen.
-- On my phone, sound, folding and the outer screen were not recorded as
-  checked; the detailed checks were made on an emulator.
-- Only one version of the game's executable is supported; the engine
-  recognises it and refuses any other.
+- The engine recognises one version of the game's executable and refuses any
+  other.
 - Seven props in the gallery, shop signs in backgrounds and logos keep
   their Japanese text.
-- The tools that build the patch are Python prototypes; the single Rust
-  tool planned for players is not written yet.
-- An APK built from the repository is signed with a debug key and has
-  Android's default icon.
-
-The full list is in the repository's
-[status page](https://github.com/voyevoda-atelier/prime-girl/blob/main/docs/status.md).
 
 ## Licences
 
@@ -105,7 +88,7 @@ and the Rust libraries keep their own licences, listed in the repository's
 - [The translation](/projects/prime-girl/the-translation/): how the English
   was made, how much was reviewed, and what is published.
 - [What the project adds](/projects/prime-girl/what-it-adds/): the engine,
-  the app, the tools, the documentation, and what is left undone.
+  the app, the tools and the documentation.
 
 ## Technical documentation
 

@@ -161,14 +161,9 @@ archive in alphabetical order, and the last one wins. So we did not touch the
 game: a tool takes the script from your own copy, changes that one value, and
 packs it in an archive whose name sorts last.
 
-## What still does not work
+## Twenty years later
 
-The DLLs, as expected. The scripts that stand in for them keep the game running
-but draw nothing, so the haze, the sparks and the noise effects are missing on
-the phone. Bringing them back means rewriting each one for Android. The
-mini-games of hollow ataraxia have not been tried.
-
-Everything else is the original game, read by a distant descendant of the
+What you read on the phone is the original game, carried by a distant descendant of the
 engine it was made for.
 
 ---

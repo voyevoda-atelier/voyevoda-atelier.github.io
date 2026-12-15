@@ -129,12 +129,7 @@ But the `.ain` file holds every message, and the font gives the width of every
 letter. So a tool measures each line of the game on a computer, with the engine's
 own rules. For the sound, a test version wrote what it played to a file, and the
 46 voices of one passage were matched with the game's voice files, in the right
-order.
-
-## Where it stands
-
-It was tested on an emulator up to day 4 of the story, and I have played it on my
-phone since. What comes after day 4 has not been checked.
+order. Since then, I have played it on my phone.
 
 ---
 

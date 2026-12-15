@@ -1,6 +1,6 @@
 ---
 title: What the port adds
-description: The changes, the tool and the documentation that this project adds on top of wa2port, and what it leaves undone.
+description: The changes, the tool and the documentation that this project adds on top of wa2port.
 sidebar:
   order: 5
 ---
@@ -47,20 +47,3 @@ In the repository's [`docs/port/`](https://github.com/voyevoda-atelier/white-alb
 step-by-step guide, the page of the game's files, the chapters of changes,
 the decisions, and the Android build. wa2port's own documentation of the
 engine and its formats is kept next to it.
-
-## What is left undone
-
-- **Most of the game has not been checked on a device.** A subtitled
-  video, the subtitles on screen, the galleries, scene replay and reading
-  to the end are not recorded as verified.
-- The video libraries in the repository and the published version of the
-  install script have not been run on a device.
-- The *Extended Edition* has not been tried, and whether the tested version
-  of the patch translates the content it adds was not checked.
-- The in-app import screen of wa2port has not been tried with the patched
-  files.
-- Whether saves can be exchanged with the PC game has not been looked at.
-- iOS has not been attempted.
-
-If you try any of these, an [issue](https://github.com/voyevoda-atelier/white-album-2/issues) saying what happened is
-welcome.

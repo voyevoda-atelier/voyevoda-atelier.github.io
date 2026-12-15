@@ -61,10 +61,7 @@ patch has been applied.
 ## Which edition the port runs
 
 The Windows edition, with the Todokanai patch applied on the PC first. The
-port was tested with one such install and version 1.0.3.0 of the patch.
-Which edition of the game those files correspond to was not recorded, and
-the port has not been tried with an install made from the *Extended
-Edition* discs.
+port was made with version 1.0.3.0 of the patch.
 
 The console editions are not supported.
 

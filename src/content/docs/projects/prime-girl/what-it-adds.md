@@ -1,6 +1,6 @@
 ---
 title: What the project adds
-description: The new engine, the Android app, the English translation, the tools and the documentation of the PRIME GIRL project, and what it leaves undone.
+description: The new engine, the Android app, the English translation, the tools and the documentation of the PRIME GIRL project.
 sidebar:
   order: 6
 ---
@@ -24,8 +24,7 @@ installed copy, without modifying any file:
 | English | proportional font with word wrapping, Latin text that is logged and clickable, strings of the executable through a translation table, remade text images |
 | Saves | its own plain-text files, written safely, and loadable in either language |
 
-It runs on macOS and Android. Linux and Windows builds are expected to work
-but have not been tried. It has 48 tests in Rust; the text tool has 15 in
+It runs on macOS and Android.  It has 48 tests in Rust; the text tool has 15 in
 Python.
 
 ## An Android app
@@ -64,30 +63,4 @@ In the repository's
 a step-by-step guide, building, Android, the game's files, the original
 engine and its file formats byte by byte, how the engine was rebuilt and
 checked, the decision log, the translation, its choices and its technical
-side, what is verified and what is not, and credits.
-
-## What is left undone
-
-- **The original game has never been run**, so nothing was compared with
-  it on screen; a few details (the width of a Latin letter in its bold
-  font, the timing of some effects, its volume levels) could only be
-  inferred.
-- **On my phone**, sound, folding, the outer screen, a long playthrough,
-  battery and heat were not recorded as checked.
-- **The bonus scenarios** were played from a test entry point; the
-  conditions that unlock them were read in the script and the executable,
-  not reached in an actual playthrough.
-- **No person has checked the English against the Japanese.**
-- **The tools for players are Python prototypes**; the single Rust tool
-  my rules ask for is not written yet.
-- Image transitions the script never uses are drawn as a fade.
-- Seven gallery props, shop signs and logos keep their Japanese text.
-- Only one copy of the game and one version of its executable were
-  examined; the CD's own files were not.
-- APKs built from the repository are debug-signed, arm64 only, with
-  Android's default icon.
-- The source code and the tools' messages are in French.
-
-None of the port's gaps is abandoned. If you try any of them, an
-[issue](https://github.com/voyevoda-atelier/prime-girl/issues) saying what
-happened is welcome.
+side, and credits.

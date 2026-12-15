@@ -81,8 +81,7 @@ Each has an entry in the repository's
   installed wa2port's own APK, which does not read the English patch.
 - **Subtitles drawn by the app.** On PC the patch draws them with a library
   that cannot exist on Android, so the app reads the same file and draws
-  the lines itself, as plain white text near the top of the picture. How
-  close this looks to the PC rendering has not been compared.
+  the lines itself, as plain white text near the top of the picture. 
 - **Game files in the app's own folder.** About 8 GB, pushed over USB. That
   route needs no storage permission, but the files must then be made
   readable for the app, which is what the install tool does.

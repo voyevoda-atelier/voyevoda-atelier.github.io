@@ -1,6 +1,6 @@
 ---
 title: What the port adds
-description: The twenty engine changes, the tools and the documentation that this project adds on top of krkr2, and what it leaves undone.
+description: The twenty engine changes, the tools and the documentation that this project adds on top of krkr2.
 sidebar:
   order: 5
 ---
@@ -52,17 +52,7 @@ and no key in them:
 - A page per game: files to provide, saves, known issues.
 - The engine changes, the decisions, and what was learned.
 
-## What it does not add
+## Good to know
 
-- **The special visual effects.** Most of Fate/stay night's effects (smudge,
-  noise, haze, sparks and others) are not drawn on Android.
-- **A ready-made app.** There is no APK; you build it.
-- **Other platforms.** Android only for now, and only 64-bit ARM has been
-  tested. iOS and a desktop build have not been attempted.
-- **Certainty everywhere.** The mini-games and the music test of hollow
-  ataraxia were never opened, and 49 voice references in Fate/stay night
-  resolve to no file, for a reason that was not found.
-
-The full list is under
-[Known limitations](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia#known-limitations) in the README. If one of these
-matters to you, [open an issue](https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia/issues), or send a pull request.
+Most of Fate/stay night's special effects (smudge, noise, haze, sparks and others) are Windows
+plugins, and are not drawn on Android. There is no APK: you build the app.

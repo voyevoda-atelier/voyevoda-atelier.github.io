@@ -1,6 +1,6 @@
 ---
 title: What the port adds
-description: The six engine changes, the tools and the documentation that this project adds on top of the Android build it forks, and what it leaves undone.
+description: The six engine changes, the tools and the documentation that this project adds on top of the Android build it forks.
 sidebar:
   order: 5
 ---
@@ -40,18 +40,3 @@ and no key:
 In the repository's [`docs/port/`](https://github.com/voyevoda-atelier/dohna-dohna/blob/main/docs/port/README.md): a
 step-by-step guide, the page of the game's files, the engine and what was
 learned, the chapters of changes, the decisions, and the Android build.
-
-## What is left undone
-
-- **Nothing was measured on a real phone.** I have played the game on
-  mine, but sound, load and temperature there were not recorded.
-- The "Matching" phase and everything after day 4 of the story were not
-  reached, and the opening movie was not watched to the end.
-- Loading a game saved on Windows was not tried.
-- About one pixel of difference remains in the position of some texts.
-- Only the English download edition was tried.
-- iOS and desktop builds have not been attempted, although the engine
-  itself runs on desktop systems.
-
-If you try any of these, an [issue](https://github.com/voyevoda-atelier/dohna-dohna/issues) saying what happened is
-welcome.

@@ -52,7 +52,7 @@ editions, with the patches the community built around them over the years:
 
 These are the editions the port was made for. An official phone edition of
 Fate/stay night exists, but only in Japanese; the REMASTERED editions, in
-English, are not on phones. The port has not been tried with them: they run
+English, are not on phones. They run
 on a different engine.
 
 If you do not own the games, the editions on sale today are

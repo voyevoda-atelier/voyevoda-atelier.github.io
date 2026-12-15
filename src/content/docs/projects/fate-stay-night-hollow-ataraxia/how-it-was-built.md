@@ -77,8 +77,7 @@ documentation had been written and reviewed.
 - **30 frames per second by default.** Plenty for a visual novel, and it
   halved the idle load.
 - **Effects left for later.** The games' special visual effects are Windows
-  plugins; on Android they are not drawn. Restoring them means rewriting
-  them in the engine, which has not been done.
+  plugins; on Android they are not drawn. 
 
 Each of these is written up with its context, the options and the
 consequences in the repository's

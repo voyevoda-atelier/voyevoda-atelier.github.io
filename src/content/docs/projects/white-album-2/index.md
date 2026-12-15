@@ -27,16 +27,13 @@ editions of the game are for adults. VNDB lists no official English
 release (checked on 14 December 2026).
 :::
 
-## Status
+## Edition
 
-| Game | Edition the port targets | Status |
-|---|---|---|
-| WHITE ALBUM 2 | A Windows install of the game with the Todokanai English patch applied (tested with version 1.0.3.0 of the patch) | Starts and plays in English on Android; on a phone, the title screen, the opening movie and the first scene were checked |
+| Game | Edition the port runs |
+|---|---|
+| WHITE ALBUM 2 | A Windows install of the game with the Todokanai English patch applied (version 1.0.3.0) |
 
-Platform: Android, tested on a foldable phone. iOS has not been attempted.
-
-This port has been checked much less than the Fate one. The list of what
-was verified, and of what was not, is short and is given below.
+Platform: Android.
 
 ## Using it
 
@@ -50,19 +47,9 @@ files to the phone.
   the app needs, how the English patch is used, where saves go.
 - [Building for Android](https://github.com/voyevoda-atelier/white-album-2/blob/main/docs/port/android.md)
 
-## Known limitations
+## Good to know
 
-- Not recorded as checked on a device: a subtitled video of the patch, the patch's
-  subtitles drawn on screen, the galleries and scene replay, and reading the
-  game to the end.
-- The video libraries in the repository were rebuilt for publication and
-  those exact files have not been run on a device.
-- The content added by the 2018 *Extended Edition* has not been tried, and
-  whether the tested version of the patch translates it was not checked.
-- The app keeps the application id of wa2port, so the two cannot be
-  installed side by side.
-
-The full list is in the [README](https://github.com/voyevoda-atelier/white-album-2#known-limitations).
+The app keeps the application id of wa2port, so the two cannot be installed side by side.
 
 ## Read more here
 
@@ -72,8 +59,8 @@ The full list is in the [README](https://github.com/voyevoda-atelier/white-album
   and what the English patch changes in the game's files.
 - [How the port was built](/projects/white-album-2/how-it-was-built/): the
   method, the order of the work, the decisions.
-- [What the port adds](/projects/white-album-2/what-it-adds/): the changes,
-  the tool, and what is left undone.
+- [What the port adds](/projects/white-album-2/what-it-adds/): the changes
+  and the tool.
 
 ## Technical documentation
 

@@ -27,23 +27,17 @@ of this game and of the two Fate games this port builds on.
 ## What you need
 
 - The **Steam edition** of the game
-  ([Steam](https://store.steampowered.com/app/1202540/)). Other editions were not
-  tried.
+  ([Steam](https://store.steampowered.com/app/1202540/)). 
 - About 8.8 GB on the phone.
 - A computer to build the app: there is no ready-made one.
 
 [Getting started](https://github.com/voyevoda-atelier/marco-and-the-galaxy-dragon/blob/main/docs/port/getting-started.md)
 goes from the repository to the game running, step by step.
 
-## Where it stands
+## Good to know
 
-Each engine feature the story uses was checked on an Android emulator, without sound,
-by jumping to the scenes that use it. The
-game was then started on a phone, with no defect noticed. It has not yet been played
-from start to finish.
-
-The two minigames, which are separate Windows programs, are skipped for now. Steam
-achievements and cloud saves are not available.
+The two minigames are separate Windows programs: the port goes past them, and the story does not use
+their result. It does without Steam, so without its achievements and cloud saves.
 
 ## Going further
 

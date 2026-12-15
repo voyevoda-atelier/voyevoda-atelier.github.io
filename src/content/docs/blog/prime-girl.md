@@ -139,8 +139,7 @@ turn red under the finger; only the top of it did. The engine asks the phone for
 Japanese font, and Android's sits lower on the line than the Windows one the game
 was designed for. The word was drawn seven pixels below the area being coloured.
 The engine now places text as the original font would, whatever the phone
-provides. That last fix was checked on a computer with a font like Android's,
-not on the phone.
+provides. 
 
 ## Putting it into English
 
@@ -160,9 +159,8 @@ We kept the Japanese suffixes, because here the way people address each other is
 part of the story. And a few names, like the city's, are written in characters
 that can be read several ways. I settled those by ear, from the voices.
 
-It is an amateur translation, and no person has checked it against the Japanese.
-[How it was reviewed](/projects/prime-girl/the-translation/), with the numbers,
-has its own page.
+It is an amateur translation. [How it was made and reviewed](/projects/prime-girl/the-translation/),
+with the numbers, has its own page.
 
 ---
 

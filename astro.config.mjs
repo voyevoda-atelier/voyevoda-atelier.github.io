@@ -71,6 +71,30 @@ export default defineConfig({
 							],
 						},
 						{
+							label: 'ghostpia',
+							collapsed: true,
+							items: [
+								{ label: 'The story', link: '/blog/ghostpia/' },
+								{ autogenerate: { directory: 'projects/ghostpia' } },
+							],
+						},
+						{
+							label: 'The House in Fata Morgana',
+							collapsed: true,
+							items: [
+								{ label: 'The story', link: '/blog/the-house-in-fata-morgana/' },
+								{ autogenerate: { directory: 'projects/the-house-in-fata-morgana' } },
+							],
+						},
+						{
+							label: 'Serial Experiments Lain',
+							collapsed: true,
+							items: [
+								{ label: 'The story', link: '/blog/serial-experiments-lain/' },
+								{ autogenerate: { directory: 'projects/serial-experiments-lain' } },
+							],
+						},
+						{
 							label: 'Marco & The Galaxy Dragon',
 							collapsed: true,
 							items: [

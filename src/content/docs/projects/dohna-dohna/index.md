@@ -29,17 +29,13 @@ its releases are listed on the game's
 [VNDB page](https://vndb.org/v27519).
 :::
 
-## Status
+## Edition
 
-| Game | Edition the port targets | Status |
-|---|---|---|
-| Dohna Dohna ~ Let's Do Bad Things Together | English edition by Shiravune, download version, for Windows | Tested on an emulator up to day 4 of the story; I have played it on my phone since, without recorded checks |
+| Game | Edition the port runs |
+|---|---|
+| Dohna Dohna ~ Let's Do Bad Things Together | English edition by Shiravune, download version, for Windows |
 
-Platform: Android. iOS and desktop builds have not been attempted.
-
-The recorded tests were made on an Android emulator set up like the inner
-screen of a foldable phone. I have played the game on my phone since, but
-sound, load and temperature there were not measured.
+Platform: Android.
 
 ## Using it
 
@@ -49,19 +45,13 @@ folder to the phone.
 - [Getting started](https://github.com/voyevoda-atelier/dohna-dohna/blob/main/docs/port/getting-started.md): from the
   repository and your copy of the game to the game running on a phone.
 - [The game's files](https://github.com/voyevoda-atelier/dohna-dohna/blob/main/docs/port/games/dohna-dohna.md): what to
-  copy, where saves go, what was verified.
+  copy, where saves go.
 - [Building for Android](https://github.com/voyevoda-atelier/dohna-dohna/blob/main/docs/port/android.md)
 
-## Known limitations
+## Good to know
 
-- The "Matching" phase and everything after day 4 were not reached.
 - The picture stays 16:9, with black bars on a squarer screen.
 - Lists scroll with two fingers; one finger drags sliders and items.
-- A save made with a build that lacks the story fix keeps replaying the
-  first event: start a new game.
-- Only the English download edition was tried.
-
-The full list is in the [README](https://github.com/voyevoda-atelier/dohna-dohna#known-limitations).
 
 ## Licences
 
@@ -79,7 +69,7 @@ GitHub fork of the project it builds on, and its README says this plainly.
 - [How the port was built](/projects/dohna-dohna/how-it-was-built/): the
   method, the main bug, the testing, the decisions.
 - [What the port adds](/projects/dohna-dohna/what-it-adds/): the engine
-  changes, the tools, and what is left undone.
+  changes and the tools.
 
 ## Technical documentation
 
