@@ -79,6 +79,14 @@ export default defineConfig({
 							],
 						},
 						{
+							label: 'Stella of The End',
+							collapsed: true,
+							items: [
+								{ label: 'The story', link: '/blog/stella-of-the-end/' },
+								{ autogenerate: { directory: 'projects/stella-of-the-end' } },
+							],
+						},
+						{
 							label: 'The House in Fata Morgana',
 							collapsed: true,
 							items: [

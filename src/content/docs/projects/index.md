@@ -12,6 +12,7 @@ description: The visual novel ports published by Atelier Voyevoda.
 | [YOU and ME and HER](/projects/you-and-me-and-her/) | Android, macOS | Diesel (Nitroplus's engine), rewritten in C++ |
 | [Marco & The Galaxy Dragon](/projects/marco-and-the-galaxy-dragon/) | Android | krkr2 (Kirikiri Z) |
 | [ghostpia](/projects/ghostpia/) | Android, macOS | Novelarium (on Unity), rewritten in Rust |
+| [Stella of The End](/projects/stella-of-the-end/) | Android, macOS | Artemis, rewritten in Rust |
 | [The House in Fata Morgana](/projects/the-house-in-fata-morgana/) | Android | krkr2 (Kirikiri 2) |
 | [Serial Experiments Lain](/projects/serial-experiments-lain/) | Android | A mod for re:Lain |
 
