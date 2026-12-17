@@ -74,8 +74,8 @@ documentation had been written and reviewed.
 - **Unlocked progress is generated, not distributed.** A tool completes a
   save that your game created, using your game's scripts; no save file is
   published.
-- **30 frames per second by default.** Plenty for a visual novel, and it
-  halved the idle load.
+- **60 frames per second by default.** The first versions ran at 30, which
+  halved the idle load but looked uneven.
 - **Effects left for later.** The games' special visual effects are Windows
   plugins; on Android they are not drawn. 
 

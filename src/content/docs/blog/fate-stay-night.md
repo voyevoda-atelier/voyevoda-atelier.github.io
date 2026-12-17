@@ -136,7 +136,8 @@ decoder, to the engine's sound system.
 
 **A phone that works less.** The engine redraws the whole screen all the time,
 even when nothing moves. Going from 60 to 30 images a second cut its idle load
-from 37 % to 17 % of a processor core. Then we noticed we had been testing a
+from 37 % to 17 % of a processor core, but the motion looked uneven, so it is back
+to 60. Then we noticed we had been testing a
 build with the compiler's optimisations turned off. With them on, the title
 screen came up in 21 seconds instead of more than 30.
 

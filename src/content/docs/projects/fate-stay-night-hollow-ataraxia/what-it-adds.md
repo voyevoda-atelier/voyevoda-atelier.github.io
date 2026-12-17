@@ -18,7 +18,7 @@ Each one has a chapter in the repository's
 | Starting the Ultimate Edition | Ordinary files are read from disk as a stream instead of being loaded whole into memory; the engine declares itself Kirikiri Z and gains the few Kirikiri Z features the patch calls. |
 | One app per game | The app finds its game and starts it; it asks for file access only when needed; one build per game, installable side by side. |
 | Video | The opening movies play in the mode the patch uses, and the game no longer waits forever at the end of the prologue. No green band under videos. |
-| Heat and speed | 30 frames per second by default, optimised native code, a 60 Hz display mode. |
+| Speed | 60 frames per second by default, optimised native code, a 60 Hz display mode. |
 | Touch, keyboard, menus | No hover left behind after a touch, an engine menu that is readable in landscape, physical keyboard keys passed to the game. |
 | Fonts | Font names with spaces, the right face in font collections, fonts registered late by scripts, tall letters no longer cut off. |
 | Text encodings | Scripts in Shift-JIS and GBK are read with the engine's own tables, because Android's converter only knows Unicode. |
